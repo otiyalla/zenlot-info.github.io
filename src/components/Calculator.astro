@@ -1,0 +1,107 @@
+---
+import StoreLinks from './StoreLinks.astro'
+---
+
+<div class="catalog"></div>
+<div class="loadedPlan" hidden></div><div class="workspace">
+  <div class="mini"></div><div class="controls">
+    <div class="picker">
+      <label
+        >Instrument<input
+          type="text"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="zen-pairs"
+          name="search"
+          placeholder="Search symbol, gold or silver"
+          autocomplete="off"
+          spellcheck="false"
+          autocapitalize="characters"
+        /></label
+      >
+      <input type="hidden" name="pair" /><button
+        class="toggleList"
+        aria-label="Toggle instrument list"
+        tabindex="-1"
+        ><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"
+          ><path d="M4 7L10 13L16 7" fill="none" stroke="currentColor" stroke-width="2"></path></svg
+        ></button
+      >
+      <div class="pairs" id="zen-pairs" role="listbox" aria-label="Instruments" hidden></div>
+    </div>
+    <label
+      >Account currency<select name="account"
+        ><option>USD</option><option>EUR</option><option>GBP</option><option>JPY</option><option
+          >CAD</option
+        ><option>AUD</option><option>CHF</option><option>CNY</option><option>INR</option></select
+      ></label
+    >
+    <label
+      >Direction<select name="side"
+        ><option value="Buy">Buy</option><option value="Sell">Sell</option></select
+      ></label
+    >
+    <label
+      ><span class="bal">Balance (USD)</span><input
+        type="number"
+        step="any"
+        inputmode="decimal"
+        name="balance"
+        value="10000"
+      /></label
+    >
+    <label
+      >Risk limit (%)<input
+        type="number"
+        step="any"
+        name="risk"
+        inputmode="decimal"
+        value="1"
+      /></label
+    >
+    <div class="setupRow">
+      <label>Entry price<input type="number" name="entry" inputmode="decimal" step="any" /></label>
+      <div class="livebox">
+        <b class="priceState"></b><small class="entryinfo" role="status"></small><button
+          class="fetchentry">Refresh price</button>
+      </div>
+    </div>
+    <div class="levels">
+      <div class="flex"><label for="sl">Stop loss</label><small class="mode-stop"></small></div>
+      <input id="sl" type="number" name="stop" inputmode="decimal" step="any" />
+      <div class="pips choices-stop"></div>
+    </div>
+    <div class="levels">
+      <div class="flex"><label for="tp">Take profit</label><small class="mode-target"></small></div>
+      <input id="tp" type="number" name="target" inputmode="decimal" step="any" />
+      <div class="pips choices-target"></div>
+    </div>
+    <button class="defaultLevels">Restore 15 / 20 pips</button>
+    <button class="reset">Reset example</button>
+  </div>
+  <div class="right">
+    <div class="output" aria-live="polite" aria-atomic="true"></div><div class="copyBar">
+      <button data-copy="setup">Copy setup</button><button data-copy="results">Copy results</button
+      ><span role="status"></span><textarea readonly hidden aria-label="Select and copy"></textarea>
+    </div>
+    <div class="livebox">
+      <b class="path"></b><small class="fxinfo" role="status"></small><div class="flex">
+        <button class="refresh">Refresh rate</button><button class="manual"
+          >Enter rate manually</button>
+      </div>
+      <label hidden class="conversion"
+        ><span></span><input type="number" name="rate" inputmode="decimal" step="any" /></label
+      >
+    </div>
+  </div>
+</div>
+<aside class="resultPrompt" hidden>
+  <div>
+    <h3 class="before">Put your trading plan into practice.</h3><p class="before">
+      Calculate your risk, record your trades and review your decisions with Zenlot.
+    </p><div class="eyeline">Get Zenlot free</div><h3>
+      You’ve calculated your risk. Now track the outcome.
+    </h3><p>Record the trade in Zenlot and check whether you followed your plan when it closes.</p>
+  </div><StoreLinks />
+</aside>

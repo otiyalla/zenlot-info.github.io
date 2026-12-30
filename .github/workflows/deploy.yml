@@ -18,6 +18,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -29,11 +30,24 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      # The site is plain static HTML — no build step. Upload the repo as-is.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Verify public build
+        env:
+          PUBLIC_INDEXABLE: 'true'
+          PUBLIC_QUOTES_URL: ${{ vars.PUBLIC_QUOTES_URL }}
+          PUBLIC_MIXPANEL_TOKEN: ${{ vars.PUBLIC_MIXPANEL_TOKEN }}
+        run: |
+          test -n "$PUBLIC_QUOTES_URL" || { echo "Set the public market endpoint before release"; exit 1; }
+          npm run verify
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist/
 
       - name: Deploy
         id: deployment

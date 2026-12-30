@@ -1,0 +1,82 @@
+---
+import Calculator from './Calculator.astro'
+---
+
+<section class="bound risk standaloneRisk" id="risk" data-id="risk">
+  <h1>Forex risk calculator</h1><p>
+    Choose an instrument for a live entry. Select a pip preset or edit either price.
+  </p>
+  <a class="jump" href="#example">Worked example</a><Calculator /><details>
+    <summary>How Zenlot calculates position size</summary><p>
+      Zenlot divides your account risk limit by the estimated loss per standard lot at the stop.
+      Zenlot uses 100,000 units per forex lot, 100 for gold and 5,000 for silver. The calculator
+      converts the quote currency into your account currency and rounds down to the nearest 0.01
+      lot. The target is optional and does not affect position size.
+    </p>
+    <p>
+      This standalone estimate excludes spread, fees, slippage and gaps. Actual losses can be
+      higher. Check your broker’s contract and lot rules. Only instrument and currency codes are
+      sent for quotes. Balances and trade levels stay in this browser. Conversion rates refresh
+      every minute while visible and expire after five minutes. Entry prices stay fixed until you
+      change them. Manual levels stay fixed when entry changes. Switching instrument or direction
+      restores the first presets. Clear take profit to calculate without a target. Changing currency
+      clears your balance. The calculator does not access your Zenlot account or place orders.
+    </p>
+  </details>
+</section>
+<section class="lesson" id="example">
+  <div class="bound pageGrid">
+    <div>
+      <div class="eyeline">Worked example</div><h2>How does stop distance change position size?</h2>
+      <p>
+        A 1% risk limit on a USD 10,000 account sets a USD 100 budget. For EUR/USD, one pip is worth
+        USD 10 per standard lot. Divide the budget by the loss per lot, then round down to the lot
+        step.
+      </p>
+      <p>Try a different stop below. Your calculator inputs stay unchanged.</p>
+    </div>
+    <div class="practice">
+      <div class="flex"><b>EUR/USD</b><span>USD 100</span></div>
+      <fieldset>
+        <legend>Stop distance</legend><div class="segments">
+          <button data-distance="10" aria-pressed="false">10 pips</button>
+          <button data-distance="15" aria-pressed="true">15 pips</button>
+          <button data-distance="25" aria-pressed="false">25 pips</button>
+        </div>
+      </fieldset>
+      <div aria-live="polite">
+        <div class="equation"></div><strong class="exampleSize"></strong><div class="flex">
+          <span>Estimated loss at stop</span><b class="exampleLoss"></b>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bound duo questions" data-id="faq">
+  <h2>Calculator FAQ</h2><div>
+    <details>
+      <summary>What is a pip?</summary><p>
+        A pip is a unit of price movement. For EUR/USD it is 0.0001. For USD/JPY it is 0.01. Metals
+        use different contract sizes and price increments.
+      </p>
+    </details>
+    <details>
+      <summary>Why does the account currency matter?</summary><p>
+        The calculator converts the estimated loss from the pair’s quote currency into your account
+        currency. Changing currencies clears the balance so you can enter the correct amount.
+      </p>
+    </details>
+    <details>
+      <summary>What happens if a quote is unavailable?</summary><p>
+        Enter your own price or refresh the quote. If conversion is required, you can enter the rate
+        manually. Check the direction of the rate before using it.
+      </p>
+    </details>
+    <details>
+      <summary>Does the estimate include fees?</summary><p>
+        No. Spreads, fees, slippage and price gaps can increase the loss. Check your broker’s
+        contract size and lot rules.
+      </p>
+    </details>
+  </div>
+</section>

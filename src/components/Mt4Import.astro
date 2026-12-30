@@ -1,0 +1,161 @@
+<section class="mast">
+  <div class="bound pageGrid importHero">
+    <div>
+      <div class="eyeline">MetaTrader 4</div><h1>Bring your MT4 history into Zenlot.</h1>
+      <p>
+        Start your trading journal with closed trades from an MT4 desktop report. Keep your broker
+        credentials private.
+      </p>
+      <button class="action" data-to="guide">See the steps</button>
+      <a class="jump" href="#preview">Try a sample import</a>
+    </div>
+    <div class="ledger">
+      <div class="flex"><b>Account History</b><small>MT4 · HTML</small></div>
+      <div class="fileLine">Statement.htm</div>
+      <div class="ticketHead"><span>Ticket</span><span>Instrument</span><span>Direction</span></div>
+      <div><span>#8416</span><b>EUR/USD</b><span>Buy</span></div>
+      <div><span>#8417</span><b>GBP/USD</b><span>Sell</span></div>
+      <div><span>#8418</span><b>USD/JPY</b><span>Buy</span></div>
+      <div><span>#8419</span><b>AUD/USD</b><span>Sell</span></div>
+      <small>Fictional report · 4 closed trades</small>
+    </div>
+  </div>
+</section>
+<section class="routine bound" data-id="guide">
+  <h2>From MT4 to your journal</h2>
+  <ol>
+    <li>
+      <b>Export your history</b><p>
+        In MT4 on your desktop, open Account History, choose a date range and select Save as Report.
+        Keep the original HTM or HTML file.
+      </p>
+    </li>
+    <li>
+      <b>Open the report in Zenlot</b><p>
+        Open Profile → Import history or sign in to the web uploader with your Zenlot account.
+      </p>
+    </li>
+    <li>
+      <b>Review before you import</b><p>
+        Confirm the broker time and symbols, then check possible matches with trades you’ve entered
+        by hand. You can undo the import from its receipt.
+      </p>
+    </li>
+  </ol>
+</section>
+<section class="lesson">
+  <div class="bound pageGrid uploadWalk">
+    <div>
+      <h2>Choose an upload method</h2><div class="routeTabs">
+        <button aria-pressed="true">Phone</button><button aria-pressed="false">Computer</button>
+      </div><p class="routeText">
+        Open Profile → Import history, then select the original report on your phone.
+      </p><p class="routeText" hidden>
+        Sign in to the web uploader with Zenlot. Upload the file, then review it in Import history
+        on your phone.
+      </p><p>
+        Link the account and verify the broker clock before confirming. Importing history leaves
+        your live balance, exposure and drawdown unchanged.
+      </p><div class="practice instructions">
+        <h3>Upload your MT4 report</h3><p>
+          Choose the report you saved from MetaTrader 4. It's an .htm or .html file, up to 10 MB.
+        </p><p>
+          In MetaTrader 4: Account History, right-click, All History, then right-click again and
+          Save as Report.
+        </p>
+      </div>
+    </div><figure>
+      <img
+        class="journalPic"
+        data-shot="match"
+        alt="Possible duplicates in the Zenlot import review"
+        decoding="async"
+      /><figcaption>Zenlot for iOS · Example data</figcaption>
+    </figure>
+  </div>
+</section><section class="lesson" id="preview">
+  <div class="bound pageGrid">
+    <div>
+      <div class="eyeline">Interactive example</div><h2>Review before you import</h2>
+      <p>
+        Check the broker’s clock and instrument symbols. Zenlot skips tickets it recognises and
+        flags possible matches with trades you entered by hand.
+      </p>
+      <p>
+        Link keeps your journal and uses the broker’s result. Keep both for distinct trades, or skip
+        the report row to leave your entry unchanged.
+      </p><p>This demo uses fictional trades. Nothing is uploaded or saved.</p>
+    </div>
+    <div class="practice receipt">
+      <div class="flex"><b>Statement.htm</b><small>MT4</small></div>
+      <div class="reviewPanel">
+        <div class="checkLine"><b>EUR/USD · GBP/USD</b><span>Ready</span></div>
+        <div class="checkLine"><b>USD/JPY</b><span>Duplicate · skipped</span></div>
+        <fieldset>
+          <legend>AUD/USD · Possible manual match</legend>
+          <div class="segments">
+            <button data-match="link" aria-pressed="false">Link</button><button
+              data-match="keep"
+              aria-pressed="false">Keep both</button
+            ><button data-match="skip" aria-pressed="false">Skip</button>
+          </div>
+        </fieldset>
+        <label class="clockCheck"
+          ><input type="checkbox" /><span
+            >Confirm the sample account, broker time (UTC+2) and symbols</span
+          ></label
+        >
+      </div>
+      <div class="receiptInfo" role="status"></div>
+      <button class="action demoConfirm" disabled>Confirm sample import</button>
+      <button class="action undoImport" hidden>Undo sample import</button>
+    </div>
+  </div>
+</section>
+<div class="bound closer">
+  <b>MT4 import guide</b><button class="action" data-to="download">Get Zenlot free</button>
+</div><section class="bound duo questions" data-id="faq">
+  <h2>Import troubleshooting</h2><div>
+    <details>
+      <summary>Why are some trades missing?</summary><p>
+        Check All History in MT4. Only closed trades are imported. Review duplicate tickets,
+        unresolved matches and unmapped symbols in the receipt.
+      </p>
+    </details><details>
+      <summary>Why do the times look wrong?</summary><p>
+        Compare a known trade with the broker clock in the preview. Correct the time setting before
+        confirming.
+      </p>
+    </details>
+    <details>
+      <summary>Which files can I use?</summary><p>
+        Use an original MT4 desktop history report in HTM or HTML format, up to 10 MB. Renaming a
+        CSV, PDF or MT5 report will not convert it.
+      </p>
+    </details>
+    <details>
+      <summary>Do I need my broker password?</summary><p>
+        No. Use your Zenlot account for the web uploader, or open it from the app with a single-use
+        code.
+      </p>
+    </details>
+    <details>
+      <summary>Does MT4 import keep syncing?</summary><p>
+        No. Each import adds closed trades from one report. Export another report when you want to
+        update your history. Zenlot checks for duplicate tickets.
+      </p>
+    </details>
+    <details>
+      <summary>Will an import affect my live balance?</summary><p>
+        Imported history leaves your live balance, exposure and drawdown unchanged.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I reverse an import?</summary><p>
+        Open the receipt and choose Undo import. Review the changes first. Trades edited since the
+        import are kept.
+      </p>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,1977 @@
+{
+  "Desktop": [
+    "Bureau",
+    "Escritorio",
+    "डेस्कटॉप"
+  ],
+  "Mobile": [
+    "Mobile",
+    "Móvil",
+    "मोबाइल"
+  ],
+  "Appearance": [
+    "Apparence",
+    "Apariencia",
+    "थीम"
+  ],
+  "System": [
+    "Système",
+    "Sistema",
+    "सिस्टम"
+  ],
+  "Light": [
+    "Clair",
+    "Claro",
+    "लाइट"
+  ],
+  "Dark": [
+    "Sombre",
+    "Oscuro",
+    "डार्क"
+  ],
+  "Sample week": [
+    "Semaine type",
+    "Semana de ejemplo",
+    "साप्ताहिक उदाहरण"
+  ],
+  "Risk calculator": [
+    "Calcul du risque",
+    "Calculadora de riesgo",
+    "जोखिम कैलकुलेटर"
+  ],
+  "Features": [
+    "Fonctionnalités",
+    "Funciones",
+    "सुविधाएँ"
+  ],
+  "MT4 import": [
+    "Import MT4",
+    "Importar de MT4",
+    "MT4 इम्पोर्ट"
+  ],
+  "FAQ": [
+    "FAQ",
+    "Preguntas",
+    "सवाल"
+  ],
+  "Download free": [
+    "Télécharger",
+    "Descargar gratis",
+    "मुफ़्त डाउनलोड"
+  ],
+  "Menu": [
+    "Menu",
+    "Menú",
+    "मेन्यू"
+  ],
+  "Forex trading journal": [
+    "Journal de trading Forex",
+    "Diario de trading de divisas",
+    "फ़ॉरेक्स ट्रेडिंग जर्नल"
+  ],
+  "Understand": [
+    "Comprenez",
+    "Conoce",
+    "हर ट्रेड के पीछे"
+  ],
+  "the trader": [
+    "vos décisions",
+    "al trader",
+    "अपने फ़ैसलों को"
+  ],
+  "behind every trade.": [
+    "à chaque trade.",
+    "detrás de cada operación.",
+    "समझें।"
+  ],
+  "Size your next position, import your MT4 history and review the decisions behind your results.": [
+    "Calculez la taille de votre position, importez votre historique MT4 et revenez sur les décisions qui expliquent vos résultats.",
+    "Calcula el tamaño de tu posición, importa tu historial de MT4 y revisa las decisiones que influyeron en tus resultados.",
+    "अपनी अगली पोज़िशन का आकार तय करें, MT4 का इतिहास इम्पोर्ट करें और देखें कि किन फ़ैसलों ने आपके नतीजों पर असर डाला।"
+  ],
+  "Download Zenlot on the App Store": [
+    "Télécharger Zenlot sur l’App Store",
+    "Descargar Zenlot en App Store",
+    "App Store से Zenlot डाउनलोड करें"
+  ],
+  "Get Zenlot on Google Play": [
+    "Installer Zenlot sur Google Play",
+    "Descargar Zenlot en Google Play",
+    "Google Play से Zenlot डाउनलोड करें"
+  ],
+  "Download on the": [
+    "Télécharger sur l’",
+    "Descargar en el",
+    "यहाँ पाएँ"
+  ],
+  "GET IT ON": [
+    "DISPONIBLE SUR",
+    "DISPONIBLE EN",
+    "यहाँ पाएँ"
+  ],
+  "Explore MT4 import": [
+    "Découvrir l’import MT4",
+    "Cómo importar de MT4",
+    "MT4 इम्पोर्ट की जानकारी"
+  ],
+  "Trading journal": [
+    "Journal de trading",
+    "Diario de trading",
+    "ट्रेडिंग जर्नल"
+  ],
+  "Sample week / 6–10 Jul": [
+    "Exemple · 6–10 juil.",
+    "Ejemplo · 6–10 jul.",
+    "उदाहरण · 6–10 जुलाई"
+  ],
+  "Choose a trading day": [
+    "Choisir un jour de trading",
+    "Elige un día de trading",
+    "ट्रेडिंग का दिन चुनें"
+  ],
+  "Previous day": [
+    "Jour précédent",
+    "Día anterior",
+    "पिछला दिन"
+  ],
+  "Calculate this trade’s risk ↓": [
+    "Calculer le risque ↓",
+    "Calcular el riesgo ↓",
+    "जोखिम की गणना करें ↓"
+  ],
+  "Next day": [
+    "Jour suivant",
+    "Día siguiente",
+    "अगला दिन"
+  ],
+  "Mon": [
+    "Lun.",
+    "Lun",
+    "सोम"
+  ],
+  "Tue": [
+    "Mar.",
+    "Mar",
+    "मंगल"
+  ],
+  "Wed": [
+    "Mer.",
+    "Mié",
+    "बुध"
+  ],
+  "Thu": [
+    "Jeu.",
+    "Jue",
+    "गुरु"
+  ],
+  "Fri": [
+    "Ven.",
+    "Vie",
+    "शुक्र"
+  ],
+  "Entry": [
+    "Entrée",
+    "Entrada",
+    "एंट्री"
+  ],
+  "Exit": [
+    "Sortie",
+    "Salida",
+    "एग्ज़िट"
+  ],
+  "15 min": [
+    "15 min",
+    "15 min",
+    "15 मिनट"
+  ],
+  "Illustrative candlestick chart showing trade entry and exit": [
+    "Graphique en chandeliers avec entrée et sortie",
+    "Gráfico de velas con entrada y salida",
+    "एंट्री और एग्ज़िट वाला कैंडलस्टिक चार्ट"
+  ],
+  "Calm / Followed plan": [
+    "Calme / Plan respecté",
+    "Calma / Seguí el plan",
+    "शांत / योजना का पालन किया"
+  ],
+  "Confident / Followed plan": [
+    "Confiance / Plan respecté",
+    "Confianza / Seguí el plan",
+    "आत्मविश्वास / योजना का पालन किया"
+  ],
+  "FOMO / Early entry": [
+    "Peur de rater le mouvement / Entrée anticipée",
+    "Miedo a perder la oportunidad / Entrada anticipada",
+    "मौका चूकने का डर / जल्दी एंट्री"
+  ],
+  "Anxious / Early exit": [
+    "Anxiété / Sortie anticipée",
+    "Ansiedad / Salida anticipada",
+    "घबराहट / जल्दी एग्ज़िट"
+  ],
+  "“I waited for the candle to close. By then I knew exactly where I’d get out if I was wrong.”": [
+    "« J’ai attendu la clôture de la bougie. Je savais alors exactement où sortir en cas d’erreur. »",
+    "«Esperé al cierre de la vela. Ya sabía en qué punto saldría si me equivocaba».",
+    "“मैंने कैंडल बंद होने तक इंतज़ार किया। तब मुझे पता था कि अगर मेरा अनुमान ग़लत हुआ तो कहाँ निकलना है।”"
+  ],
+  "“My stop was hit. I’d already decided how much to risk, so I closed the chart and went for a walk.”": [
+    "« Mon stop a été touché. J’avais déjà fixé mon risque, alors j’ai fermé le graphique pour aller marcher. »",
+    "«El precio tocó mi stop. Ya había decidido cuánto arriesgar, así que cerré el gráfico y salí a caminar».",
+    "“स्टॉप लॉस लग गया। मैंने पहले ही जोखिम तय कर लिया था, इसलिए चार्ट बंद करके टहलने निकल गया।”"
+  ],
+  "“I got in before the candle closed. The trade worked out, but I’d promised myself I’d wait.”": [
+    "« J’ai pris position avant la clôture de la bougie. Le trade a marché, mais je m’étais promis d’attendre. »",
+    "«Entré antes del cierre de la vela. La operación salió bien, pero me había prometido esperar».",
+    "“मैंने कैंडल बंद होने से पहले एंट्री ली। ट्रेड अच्छा रहा, लेकिन मैंने ख़ुद से इंतज़ार करने का वादा किया था।”"
+  ],
+  "“I closed as soon as price pulled back. Looking at my chart now, I can’t find a reason in my plan for that exit.”": [
+    "« J’ai clôturé dès le repli du cours. En revoyant le graphique, rien dans mon plan ne justifiait cette sortie. »",
+    "«Cerré en cuanto retrocedió el precio. Al revisar el gráfico, no veo nada en mi plan que justificara esa salida».",
+    "“भाव थोड़ा पीछे हटते ही मैंने ट्रेड बंद कर दिया। अब चार्ट देखकर लगता है कि मेरी योजना में इस एग्ज़िट की कोई वजह नहीं थी।”"
+  ],
+  "“I set a reminder for the candle close. It made waiting much easier than it was on Wednesday.”": [
+    "« J’ai mis une alerte pour la clôture de la bougie. Ça m’a aidé à patienter, bien plus que mercredi. »",
+    "«Puse una alerta para el cierre de la vela. Me costó mucho menos esperar que el miércoles».",
+    "“मैंने कैंडल बंद होने का अलर्ट लगाया। बुधवार के मुकाबले इंतज़ार करना बहुत आसान था।”"
+  ],
+  "Zenlot risk calculator": [
+    "Calcul du risque avec Zenlot",
+    "Calculadora de riesgo de Zenlot",
+    "Zenlot जोखिम कैलकुलेटर"
+  ],
+  "Choose an instrument for a live entry. Select a pip preset or edit either price.": [
+    "Choisissez un instrument pour obtenir le cours actuel. Sélectionnez une distance en pips ou modifiez les prix.",
+    "Elige un instrumento para obtener el precio actual. Selecciona una distancia en pips o edita los precios.",
+    "मौजूदा भाव के लिए इंस्ट्रूमेंट चुनें। पिप्स में दूरी चुनें या सीधे भाव बदलें।"
+  ],
+  "Instrument": [
+    "Instrument",
+    "Instrumento",
+    "इंस्ट्रूमेंट"
+  ],
+  "Search symbol, gold or silver": [
+    "Symbole, or ou argent",
+    "Símbolo, oro o plata",
+    "सिंबल, सोना या चाँदी खोजें"
+  ],
+  "Toggle instrument list": [
+    "Afficher ou masquer les instruments",
+    "Mostrar u ocultar instrumentos",
+    "इंस्ट्रूमेंट सूची खोलें या बंद करें"
+  ],
+  "Instruments": [
+    "Instruments",
+    "Instrumentos",
+    "इंस्ट्रूमेंट"
+  ],
+  "Gold": [
+    "Or",
+    "Oro",
+    "सोना"
+  ],
+  "Silver": [
+    "Argent",
+    "Plata",
+    "चाँदी"
+  ],
+  "No matching instrument": [
+    "Aucun instrument trouvé",
+    "No hay coincidencias",
+    "कोई इंस्ट्रूमेंट नहीं मिला"
+  ],
+  "Account currency": [
+    "Devise du compte",
+    "Divisa de la cuenta",
+    "खाते की मुद्रा"
+  ],
+  "Direction": [
+    "Sens",
+    "Dirección",
+    "दिशा"
+  ],
+  "Buy": [
+    "Achat",
+    "Compra",
+    "खरीद"
+  ],
+  "Sell": [
+    "Vente",
+    "Venta",
+    "बिक्री"
+  ],
+  "Balance": [
+    "Solde",
+    "Saldo",
+    "बैलेंस"
+  ],
+  "Risk limit (%)": [
+    "Risque maximal (%)",
+    "Riesgo máximo (%)",
+    "जोखिम सीमा (%)"
+  ],
+  "Entry price": [
+    "Prix d’entrée",
+    "Precio de entrada",
+    "एंट्री का भाव"
+  ],
+  "Refresh price": [
+    "Actualiser le prix",
+    "Actualizar precio",
+    "भाव अपडेट करें"
+  ],
+  "Stop loss": [
+    "Stop loss",
+    "Stop loss",
+    "स्टॉप लॉस"
+  ],
+  "Take profit": [
+    "Take profit",
+    "Take profit",
+    "टेक प्रॉफ़िट"
+  ],
+  "Restore 15 / 20 pips": [
+    "Rétablir 15 / 20 pips",
+    "Restaurar 15 / 20 pips",
+    "15 / 20 पिप्स बहाल करें"
+  ],
+  "Reset example": [
+    "Réinitialiser l’exemple",
+    "Reiniciar ejemplo",
+    "उदाहरण रीसेट करें"
+  ],
+  "Refresh rate": [
+    "Actualiser le taux",
+    "Actualizar tasa",
+    "दर अपडेट करें"
+  ],
+  "Enter rate manually": [
+    "Saisir le taux",
+    "Introducir tasa",
+    "दर ख़ुद भरें"
+  ],
+  "Use live rate": [
+    "Utiliser le taux actuel",
+    "Usar tasa actual",
+    "लाइव दर इस्तेमाल करें"
+  ],
+  "Auto": [
+    "Auto",
+    "Auto",
+    "ऑटो"
+  ],
+  "Manual": [
+    "Manuel",
+    "Manual",
+    "मैनुअल"
+  ],
+  "Cleared": [
+    "Vide",
+    "Vacío",
+    "खाली"
+  ],
+  "Set manually": [
+    "À saisir",
+    "Introducir",
+    "ख़ुद भरें"
+  ],
+  "Enter price": [
+    "Saisir le prix",
+    "Introduce el precio",
+    "भाव भरें"
+  ],
+  "Waiting for entry": [
+    "Entrée attendue",
+    "Falta la entrada",
+    "एंट्री भरें"
+  ],
+  "pips": [
+    "pips",
+    "pips",
+    "पिप्स"
+  ],
+  "Position size": [
+    "Taille de position",
+    "Tamaño de posición",
+    "पोज़िशन का आकार"
+  ],
+  "Risk limit": [
+    "Risque maximal",
+    "Riesgo máximo",
+    "जोखिम सीमा"
+  ],
+  "Estimated loss at stop": [
+    "Perte estimée au stop",
+    "Pérdida estimada al stop",
+    "स्टॉप पर अनुमानित नुकसान"
+  ],
+  "Est. loss at stop": [
+    "Perte au stop",
+    "Pérdida al stop",
+    "स्टॉप पर नुकसान"
+  ],
+  "Stop distance": [
+    "Distance du stop",
+    "Distancia al stop",
+    "स्टॉप की दूरी"
+  ],
+  "Reward to risk": [
+    "Ratio gain/risque",
+    "Beneficio/riesgo",
+    "लाभ / जोखिम"
+  ],
+  "No conversion needed.": [
+    "Aucune conversion nécessaire.",
+    "No hace falta convertir.",
+    "मुद्रा बदलने की ज़रूरत नहीं है।"
+  ],
+  "Sample prices. Select an instrument for a live entry.": [
+    "Prix fictifs. Choisissez un instrument pour voir le cours actuel.",
+    "Precios de ejemplo. Elige un instrumento para ver el precio actual.",
+    "ये उदाहरण के भाव हैं। लाइव भाव के लिए इंस्ट्रूमेंट चुनें।"
+  ],
+  "How Zenlot calculates position size": [
+    "Comment Zenlot calcule la taille de position",
+    "Cómo calcula Zenlot el tamaño de posición",
+    "Zenlot पोज़िशन का आकार कैसे निकालता है"
+  ],
+  "Zenlot divides your account risk limit by the estimated loss per standard lot at the stop. Zenlot uses 100,000 units per forex lot, 100 for gold and 5,000 for silver. The calculator converts the quote currency into your account currency and rounds down to the nearest 0.01 lot. The target is optional and does not affect position size.": [
+    "Zenlot divise le risque maximal par la perte estimée au stop pour un lot standard. Un lot représente 100 000 unités sur le Forex, 100 pour l’or et 5 000 pour l’argent. Le calculateur convertit les montants dans la devise du compte et arrondit la taille au centième de lot inférieur. La cible est facultative et ne modifie pas la taille.",
+    "Zenlot divide el riesgo máximo por la pérdida estimada de un lote al alcanzar el stop. Usa 100.000 unidades por lote de divisas, 100 para oro y 5.000 para plata. Convierte los importes a la divisa de la cuenta y redondea el tamaño hacia abajo a 0,01 lotes. El objetivo es opcional y no afecta al tamaño.",
+    "Zenlot जोखिम सीमा को स्टॉप पर एक लॉट के अनुमानित नुकसान से भाग देता है। फ़ॉरेक्स के एक लॉट में 1,00,000 यूनिट, सोने में 100 और चाँदी में 5,000 यूनिट हैं। कैलकुलेटर रकम को खाते की मुद्रा में बदलता है और आकार को 0.01 लॉट के निचले स्तर तक रखता है। लक्ष्य वैकल्पिक है और इससे आकार नहीं बदलता।"
+  ],
+  "This standalone estimate excludes spread, fees, slippage and gaps. Actual losses can be higher. Check your broker’s contract and lot rules. Only instrument and currency codes are sent for quotes. Balances and trade levels stay in this browser. Conversion rates refresh every minute while visible and expire after five minutes. Entry prices stay fixed until you change them. Manual levels stay fixed when entry changes. Switching instrument or direction restores the first presets. Clear take profit to calculate without a target. Changing currency clears your balance. The calculator does not access your Zenlot account or place orders.": [
+    "Cette estimation exclut spread, frais, glissement et écarts de cotation. Les pertes peuvent être supérieures. Vérifiez les règles de votre courtier. Seuls les codes des instruments et devises sont transmis. Solde et prix restent dans le navigateur. Les taux visibles sont actualisés chaque minute et expirent après cinq minutes. Le prix d’entrée reste fixe. Les niveaux manuels sont conservés si l’entrée change. Changer de sens ou d’instrument rétablit les préréglages. Effacez le take profit pour retirer la cible. Changer de devise efface le solde. Aucun accès au compte Zenlot ni passage d’ordre.",
+    "La estimación excluye diferencial, comisiones, deslizamientos y huecos. Las pérdidas pueden ser mayores. Consulta las reglas de tu bróker. Solo se envían códigos de instrumentos y divisas. El saldo y los niveles quedan en el navegador. Las tasas visibles se actualizan cada minuto y caducan a los cinco. La entrada queda fija. Los niveles manuales se conservan al editarla. Cambiar de dirección o instrumento restablece los valores iniciales. Borra el take profit para quitar el objetivo. Cambiar de divisa borra el saldo. No se accede a tu cuenta de Zenlot ni se envían órdenes.",
+    "अनुमान में स्प्रेड, शुल्क, स्लिपेज और गैप शामिल नहीं हैं। नुकसान ज़्यादा हो सकता है। ब्रोकर के नियम जाँचें। सिर्फ़ इंस्ट्रूमेंट और मुद्रा के कोड भेजे जाते हैं। बैलेंस और भाव ब्राउज़र में रहते हैं। दिखाई देने वाली दरें हर मिनट अपडेट होती हैं और पाँच मिनट बाद अमान्य हो जाती हैं। एंट्री स्थिर रहती है। एंट्री बदलने पर मैनुअल स्तर नहीं बदलते। दिशा या इंस्ट्रूमेंट बदलने पर शुरुआती सेटिंग लौटती है। लक्ष्य हटाने के लिए टेक प्रॉफ़िट खाली करें। मुद्रा बदलने पर बैलेंस हट जाता है। कैलकुलेटर आपके खाते तक पहुँच नहीं लेता और ऑर्डर नहीं भेजता।"
+  ],
+  "Inside Zenlot": [
+    "Dans Zenlot",
+    "Dentro de Zenlot",
+    "Zenlot में"
+  ],
+  "What would you do differently next time?": [
+    "Que changeriez-vous la prochaine fois ?",
+    "¿Qué harías diferente la próxima vez?",
+    "अगली बार आप क्या अलग करेंगे?"
+  ],
+  "Write a reflection": [
+    "Faire le point",
+    "Escribe una reflexión",
+    "अपने अनुभव लिखें"
+  ],
+  "Save your first impression while the trade is fresh. Tag the emotion you felt and record whether you stuck to your rules.": [
+    "Notez vos impressions à chaud, précisez votre émotion et indiquez si vous avez respecté vos règles.",
+    "Anota tus primeras impresiones, etiqueta la emoción que sentiste e indica si seguiste tus reglas.",
+    "ट्रेड के तुरंत बाद अपने विचार लिखें। अपनी भावना चुनें और दर्ज करें कि आपने नियम माने या नहीं।"
+  ],
+  "Find a recurring habit": [
+    "Repérer une habitude",
+    "Detecta un hábito",
+    "बार-बार दोहराई जाने वाली आदत पहचानें"
+  ],
+  "After 10 evaluated trades, Behavioural Insights shows patterns in your decisions. Open the trades behind each finding to see what happened.": [
+    "Après 10 trades évalués, l’analyse comportementale révèle vos habitudes. Consultez les trades concernés pour comprendre ce qui s’est passé.",
+    "Tras 10 operaciones evaluadas, el análisis de comportamiento muestra patrones en tus decisiones. Abre cada operación para ver qué ocurrió.",
+    "10 ट्रेड के मूल्यांकन के बाद व्यवहार विश्लेषण आपके फ़ैसलों में पैटर्न दिखाता है। संबंधित ट्रेड खोलकर देखें कि क्या हुआ था।"
+  ],
+  "Review the week": [
+    "Revoir la semaine",
+    "Revisa la semana",
+    "हफ़्ते की समीक्षा करें"
+  ],
+  "Compare gains and losses in pips. Go back to your notes to see which decisions you want to repeat.": [
+    "Comparez les gains et pertes en pips. Relisez vos notes pour repérer les décisions à reproduire.",
+    "Compara ganancias y pérdidas en pips. Relee tus notas para decidir qué repetir.",
+    "पिप्स में फ़ायदे और नुकसान की तुलना करें। अपने नोट्स पढ़कर तय करें कि कौन से फ़ैसले दोहराने हैं।"
+  ],
+  "Zenlot post-trade reflection form": [
+    "Bilan après un trade",
+    "Reflexión tras una operación",
+    "ट्रेड के बाद की समीक्षा"
+  ],
+  "Behavioural Insights and supporting trades": [
+    "Analyse comportementale et trades associés",
+    "Análisis de comportamiento y operaciones relacionadas",
+    "व्यवहार विश्लेषण और संबंधित ट्रेड"
+  ],
+  "Weekly analysis in Zenlot": [
+    "Analyse hebdomadaire dans Zenlot",
+    "Análisis semanal en Zenlot",
+    "Zenlot में साप्ताहिक विश्लेषण"
+  ],
+  "Zenlot for iOS · Example data": [
+    "Zenlot sur iOS · Exemple",
+    "Zenlot para iOS · Ejemplo",
+    "iOS के लिए Zenlot · उदाहरण"
+  ],
+  "Start with the trades you’ve already made.": [
+    "Commencez par vos trades passés.",
+    "Empieza con tus operaciones anteriores.",
+    "अपने पिछले ट्रेड से शुरुआत करें।"
+  ],
+  "Import closed trades directly from an MT4 desktop report. There’s no need to connect your broker account or share a password.": [
+    "Importez vos trades clôturés depuis un rapport MT4 sur ordinateur, sans connecter votre compte de courtage ni partager de mot de passe.",
+    "Importa operaciones cerradas desde un informe de MT4 para escritorio sin vincular tu cuenta de bróker ni compartir tu contraseña.",
+    "डेस्कटॉप की MT4 रिपोर्ट से बंद ट्रेड इम्पोर्ट करें। ब्रोकर खाता जोड़ने या पासवर्ड देने की ज़रूरत नहीं है।"
+  ],
+  "Get Zenlot": [
+    "Télécharger Zenlot",
+    "Descargar Zenlot",
+    "Zenlot डाउनलोड करें"
+  ],
+  "Export your history": [
+    "Exportez votre historique",
+    "Exporta tu historial",
+    "इतिहास एक्सपोर्ट करें"
+  ],
+  "In MT4 on your desktop, open Account History, choose a date range and select Save as Report. Keep the original HTM or HTML file.": [
+    "Dans MT4 sur ordinateur, ouvrez l’historique du compte, choisissez une période et enregistrez le rapport. Conservez le fichier HTM ou HTML d’origine.",
+    "En MT4 para escritorio, abre el historial de la cuenta, elige el periodo y selecciona Guardar como informe. Conserva el archivo HTM o HTML original.",
+    "डेस्कटॉप पर MT4 में Account History खोलें। तारीखें चुनें और Save as Report पर क्लिक करें। मूल HTM या HTML फ़ाइल रखें।"
+  ],
+  "Open the report in Zenlot": [
+    "Ouvrez le rapport dans Zenlot",
+    "Abre el informe en Zenlot",
+    "Zenlot में रिपोर्ट खोलें"
+  ],
+  "Open Profile → Import history or sign in to the web uploader with your Zenlot account.": [
+    "Ouvrez Profil → Historique des imports ou connectez-vous à l’outil web avec votre compte Zenlot.",
+    "Abre Perfil → Historial de importaciones o accede al cargador web con tu cuenta de Zenlot.",
+    "प्रोफ़ाइल → इम्पोर्ट इतिहास खोलें या Zenlot खाते से वेब अपलोडर में साइन इन करें।"
+  ],
+  "Review before you import": [
+    "Vérifiez avant d’importer",
+    "Revisa antes de importar",
+    "इम्पोर्ट से पहले जाँचें"
+  ],
+  "Confirm the broker time and symbols, then check possible matches with trades you’ve entered by hand. You can undo the import from its receipt.": [
+    "Confirmez l’heure du courtier et les symboles, puis vérifiez les doublons possibles avec vos saisies manuelles. Le reçu permet d’annuler l’import.",
+    "Confirma la hora del bróker y los símbolos. Revisa las coincidencias con operaciones manuales. Puedes deshacer la importación desde el recibo.",
+    "ब्रोकर का समय और सिंबल जाँचें। पहले दर्ज किए ट्रेड से संभावित मिलान देखें। रसीद से इम्पोर्ट वापस ले सकते हैं।"
+  ],
+  "Questions about Zenlot": [
+    "Questions sur Zenlot",
+    "Preguntas sobre Zenlot",
+    "Zenlot के बारे में सवाल"
+  ],
+  "Is Zenlot free?": [
+    "Zenlot est-il gratuit ?",
+    "¿Zenlot es gratis?",
+    "क्या Zenlot मुफ़्त है?"
+  ],
+  "Yes. Zenlot is currently free on iOS and Android.": [
+    "Oui. Zenlot est actuellement gratuit sur iOS et Android.",
+    "Sí. Actualmente Zenlot es gratis en iOS y Android.",
+    "हाँ। अभी Zenlot iOS और Android पर मुफ़्त है।"
+  ],
+  "Does Zenlot place trades?": [
+    "Zenlot passe-t-il des ordres ?",
+    "¿Zenlot ejecuta operaciones?",
+    "क्या Zenlot ऑर्डर भेजता है?"
+  ],
+  "No. Zenlot is a journal. Orders stay with your broker.": [
+    "Non. Zenlot est un journal. Vos ordres restent chez votre courtier.",
+    "No. Zenlot es un diario. Tu bróker gestiona las órdenes.",
+    "नहीं। Zenlot एक जर्नल है। ऑर्डर आपके ब्रोकर के पास रहते हैं।"
+  ],
+  "Does MT4 import keep syncing?": [
+    "La synchronisation MT4 est-elle continue ?",
+    "¿MT4 se sincroniza continuamente?",
+    "क्या MT4 का डेटा अपने आप अपडेट होता है?"
+  ],
+  "No. Each import adds closed trades from one report. Export another report when you want to update your history. Zenlot checks for duplicate tickets.": [
+    "Non. Chaque import ajoute les trades clôturés d’un rapport. Exportez un nouveau rapport pour actualiser votre historique. Zenlot vérifie les doublons.",
+    "No. Cada informe añade operaciones cerradas. Exporta otro para actualizar el historial. Zenlot comprueba si hay tickets duplicados.",
+    "नहीं। हर रिपोर्ट से बंद ट्रेड जुड़ते हैं। अपडेट के लिए नई रिपोर्ट एक्सपोर्ट करें। Zenlot डुप्लिकेट टिकट जाँचता है।"
+  ],
+  "Will an import affect my live balance?": [
+    "L’import modifie-t-il mon solde actuel ?",
+    "¿La importación cambia mi saldo actual?",
+    "क्या इम्पोर्ट से मेरा बैलेंस बदलेगा?"
+  ],
+  "Imported history leaves your live balance, exposure and drawdown unchanged.": [
+    "L’import ne modifie ni votre solde actuel, ni votre exposition, ni votre drawdown.",
+    "La importación no modifica el saldo actual, la exposición ni el drawdown.",
+    "इम्पोर्ट से मौजूदा बैलेंस, एक्सपोज़र और ड्रॉडाउन नहीं बदलते।"
+  ],
+  "What does R mean in the sample week?": [
+    "Que signifie R dans l’exemple ?",
+    "¿Qué significa R en el ejemplo?",
+    "उदाहरण में R का क्या अर्थ है?"
+  ],
+  "One R is the amount you planned to risk on a trade. A result of +1.2R means you gained 1.2 times that amount.": [
+    "Un R correspond au montant que vous aviez prévu de risquer. Un résultat de +1,2R représente un gain de 1,2 fois ce montant.",
+    "Una R es el importe que planeabas arriesgar. Un resultado de +1,2R significa que ganaste 1,2 veces ese importe.",
+    "एक R वह रकम है जिसका जोखिम आपने तय किया था। +1.2R का अर्थ है उस रकम का 1.2 गुना लाभ।"
+  ],
+  "Review your next trade": [
+    "Analysez votre prochain trade",
+    "Revisa tu próxima operación",
+    "अपने अगले ट्रेड की समीक्षा"
+  ],
+  "with Zenlot.": [
+    "avec Zenlot.",
+    "con Zenlot.",
+    "Zenlot के साथ करें।"
+  ],
+  "Support": [
+    "Assistance",
+    "Soporte",
+    "सहायता"
+  ],
+  "Privacy": [
+    "Confidentialité",
+    "Privacidad",
+    "गोपनीयता"
+  ],
+  "Account deletion": [
+    "Supprimer le compte",
+    "Eliminar cuenta",
+    "खाता हटाएँ"
+  ],
+  "Zenlot does not provide financial advice or trade signals. Trading carries risk, including loss of capital. The sample journal and charts use fictional data.": [
+    "Zenlot ne fournit ni conseil financier ni signal de trading. Le trading présente un risque de perte en capital. Les données du journal et des graphiques sont fictives.",
+    "Zenlot no ofrece asesoramiento financiero ni señales de trading. Operar conlleva riesgos, incluida la pérdida de capital. El diario y los gráficos de ejemplo usan datos ficticios.",
+    "Zenlot वित्तीय सलाह या ट्रेडिंग सिग्नल नहीं देता। ट्रेडिंग में पूँजी खोने का जोखिम है। उदाहरण के जर्नल और चार्ट के आँकड़े काल्पनिक हैं।"
+  ],
+  "Adjust the inputs to see the updated estimate.": [
+    "Modifiez les valeurs pour actualiser le calcul.",
+    "Ajusta los datos para actualizar el cálculo.",
+    "अनुमान देखने के लिए मान बदलें।"
+  ],
+  "Checking market price…": [
+    "Recherche du cours…",
+    "Consultando precio…",
+    "भाव देखा जा रहा है…"
+  ],
+  "Checking the latest rate…": [
+    "Recherche du taux…",
+    "Consultando tasa…",
+    "दर देखी जा रही है…"
+  ],
+  "Getting the entry price…": [
+    "Cours en attente…",
+    "Obteniendo precio…",
+    "एंट्री का भाव आ रहा है…"
+  ],
+  "Getting the conversion rate…": [
+    "Taux en attente…",
+    "Obteniendo tasa…",
+    "विनिमय दर आ रही है…"
+  ],
+  "Enter a price or refresh the quote.": [
+    "Saisissez un prix ou actualisez le cours.",
+    "Introduce el precio o actualiza la cotización.",
+    "भाव भरें या अपडेट करें।"
+  ],
+  "Enter your stop loss.": [
+    "Saisissez votre stop loss.",
+    "Introduce el stop loss.",
+    "स्टॉप लॉस भरें।"
+  ],
+  "Enter a positive conversion rate.": [
+    "Saisissez un taux positif.",
+    "Introduce una tasa positiva.",
+    "शून्य से अधिक दर भरें।"
+  ],
+  "A fresh conversion rate is required.": [
+    "Un taux récent est nécessaire.",
+    "Se necesita una tasa reciente.",
+    "नई विनिमय दर चाहिए।"
+  ],
+  "Enter a positive account balance up to 1 trillion.": [
+    "Saisissez un solde positif de 1 000 milliards maximum.",
+    "Introduce un saldo positivo de hasta un billón.",
+    "शून्य से अधिक और 10 खरब तक का बैलेंस भरें।"
+  ],
+  "Risk must be above 0% and at most 100%.": [
+    "Le risque doit dépasser 0 % et ne pas dépasser 100 %.",
+    "El riesgo debe superar el 0 % y no exceder el 100 %.",
+    "जोखिम 0% से ज़्यादा और 100% तक होना चाहिए।"
+  ],
+  "Enter positive prices and a valid conversion rate.": [
+    "Saisissez des prix positifs et un taux valide.",
+    "Introduce precios positivos y una tasa válida.",
+    "सही भाव और विनिमय दर भरें।"
+  ],
+  "For a buy, set the stop below entry.": [
+    "Pour un achat, placez le stop sous l’entrée.",
+    "Para comprar, coloca el stop por debajo de la entrada.",
+    "खरीद के लिए स्टॉप एंट्री से नीचे रखें।"
+  ],
+  "For a sell, set the stop above entry.": [
+    "Pour une vente, placez le stop au-dessus de l’entrée.",
+    "Para vender, coloca el stop por encima de la entrada.",
+    "बिक्री के लिए स्टॉप एंट्री से ऊपर रखें।"
+  ],
+  "Set the target above entry or leave it blank.": [
+    "Placez la cible au-dessus de l’entrée ou laissez le champ vide.",
+    "Fija el objetivo por encima de la entrada o déjalo vacío.",
+    "लक्ष्य एंट्री से ऊपर रखें या खाली छोड़ें।"
+  ],
+  "Set the target below entry or leave it blank.": [
+    "Placez la cible sous l’entrée ou laissez le champ vide.",
+    "Fija el objetivo por debajo de la entrada o déjalo vacío.",
+    "लक्ष्य एंट्री से नीचे रखें या खाली छोड़ें।"
+  ],
+  "No position fits the risk allowance at the minimum lot size.": [
+    "Même le lot minimal dépasse le risque autorisé.",
+    "El lote mínimo supera el riesgo permitido.",
+    "न्यूनतम लॉट भी जोखिम सीमा से ज़्यादा है।"
+  ],
+  "No fresh quote. Enter a price or retry.": [
+    "Cours indisponible. Saisissez un prix ou réessayez.",
+    "Sin cotización reciente. Introduce un precio o reintenta.",
+    "ताज़ा भाव नहीं मिला। भाव भरें या फिर कोशिश करें।"
+  ],
+  "No fresh quote. Refresh or enter a rate manually.": [
+    "Taux indisponible. Actualisez ou saisissez un taux.",
+    "Sin tasa reciente. Actualiza o introduce la tasa.",
+    "नई दर नहीं मिली। अपडेट करें या दर भरें।"
+  ],
+  "Manual entry. Refresh to replace it.": [
+    "Prix manuel. Actualisez pour le remplacer.",
+    "Precio manual. Actualiza para sustituirlo.",
+    "भाव आपने भरा है। बदलने के लिए अपडेट करें।"
+  ],
+  "Manual conversion · Updates paused": [
+    "Taux manuel · Actualisation suspendue",
+    "Tasa manual · Actualización en pausa",
+    "मैनुअल दर · अपडेट बंद"
+  ],
+  "Conversion expired.": [
+    "Taux expiré.",
+    "Tasa caducada.",
+    "दर पुरानी हो गई है।"
+  ],
+  "Entry snapshot is over five minutes old. Request a new quote or edit it.": [
+    "Le cours date de plus de cinq minutes. Actualisez-le ou modifiez-le.",
+    "El precio tiene más de cinco minutos. Actualízalo o edítalo.",
+    "भाव पाँच मिनट से अधिक पुराना है। अपडेट करें या बदलें।"
+  ],
+  "Check the conversion rate.": [
+    "Vérifiez le taux.",
+    "Revisa la tasa.",
+    "दर जाँचें।"
+  ],
+  "Check trade inputs.": [
+    "Vérifiez les valeurs.",
+    "Revisa los datos.",
+    "मान जाँचें।"
+  ],
+  "Check prices and rate.": [
+    "Vérifiez les prix et le taux.",
+    "Revisa precios y tasa.",
+    "भाव और दर जाँचें।"
+  ],
+  "Check the target price.": [
+    "Vérifiez la cible.",
+    "Revisa el objetivo.",
+    "लक्ष्य जाँचें।"
+  ],
+  "Load": [
+    "Charger",
+    "Cargar",
+    "लोड करें"
+  ],
+  "lots": [
+    "lots",
+    "lotes",
+    "लॉट"
+  ],
+  "conversion": [
+    "conversion",
+    "conversión",
+    "विनिमय"
+  ],
+  "Last valid quote": [
+    "Dernier cours valide",
+    "Última cotización válida",
+    "आखिरी मान्य भाव"
+  ],
+  "Language": [
+    "Langue",
+    "Idioma",
+    "भाषा"
+  ],
+  "Week in focus": [
+    "La semaine en détail",
+    "La semana en detalle",
+    "इस हफ़्ते पर नज़र"
+  ],
+  "instruments": [
+    "instruments",
+    "instrumentos",
+    "इंस्ट्रूमेंट"
+  ],
+  "9 account currencies": [
+    "9 devises de compte",
+    "9 divisas de cuenta",
+    "खाते की 9 मुद्राएँ"
+  ],
+  "Zenlot app cache": [
+    "Cache Zenlot",
+    "Caché de Zenlot",
+    "Zenlot ऐप कैश"
+  ],
+  "22 Dec 2026": [
+    "22 déc. 2026",
+    "22 dic 2026",
+    "22 दिस॰ 2026"
+  ],
+  "Choose an instrument.": [
+    "Sélectionnez un instrument.",
+    "Selecciona un instrumento.",
+    "इंस्ट्रूमेंट चुनें।"
+  ],
+  "Know your risk.": [
+    "Mesurez votre risque.",
+    "Conoce tu riesgo.",
+    "अपना जोखिम जानें।"
+  ],
+  "Understand your trades.": [
+    "Comprenez vos trades.",
+    "Entiende tus operaciones.",
+    "अपने ट्रेड समझें।"
+  ],
+  "Calculate your position size, journal your trades and spot the habits behind your results.": [
+    "Calculez la taille de votre position, consignez vos trades et repérez les habitudes qui influencent vos résultats.",
+    "Calcula el tamaño de tu posición, registra tus operaciones y descubre qué hábitos influyen en tus resultados.",
+    "अपनी पोज़िशन का आकार निकालें, ट्रेड दर्ज करें और जानें कि किन आदतों का आपके नतीजों पर असर पड़ता है।"
+  ],
+  "Try the risk calculator": [
+    "Essayer le calculateur de risque",
+    "Probar la calculadora de riesgo",
+    "जोखिम कैलकुलेटर आज़माएँ"
+  ],
+  "Verdict": [
+    "Verdict",
+    "Veredicto",
+    "नतीजा"
+  ],
+  "Trade verdict": [
+    "Verdict du trade",
+    "Veredicto de la operación",
+    "ट्रेड का नतीजा"
+  ],
+  "Was it a good trade?": [
+    "Était-ce un bon trade ?",
+    "¿Fue una buena operación?",
+    "क्या यह अच्छा ट्रेड था?"
+  ],
+  "The plan was to wait for a reversal and a chart pattern. Change the entry or the result to see how Zenlot grades the trade.": [
+    "Le plan prévoyait d’attendre un retournement et une figure graphique. Changez l’entrée ou le résultat pour voir comment Zenlot évalue le trade.",
+    "El plan era esperar un giro y un patrón en el gráfico. Cambia la entrada o el resultado para ver cómo Zenlot evalúa la operación.",
+    "प्लान था कि भाव की दिशा बदलने और चार्ट पर पैटर्न बनने का इंतज़ार करें। एंट्री या नतीजा बदलकर देखें कि Zenlot ट्रेड को कैसे आँकता है।"
+  ],
+  "Entered early": [
+    "Entrée anticipée",
+    "Entrada anticipada",
+    "जल्दी एंट्री ली"
+  ],
+  "Waited for both": [
+    "Deux signaux attendus",
+    "Esperé ambas señales",
+    "दोनों का इंतज़ार किया"
+  ],
+  "Outcome": [
+    "Résultat",
+    "Resultado",
+    "नतीजा"
+  ],
+  "Target hit": [
+    "Objectif atteint",
+    "Objetivo alcanzado",
+    "लक्ष्य मिला"
+  ],
+  "Stopped out": [
+    "Stop atteint",
+    "Saltó el stop",
+    "स्टॉप लगा"
+  ],
+  "Sample trade": [
+    "Trade fictif",
+    "Operación de ejemplo",
+    "उदाहरण ट्रेड"
+  ],
+  "Setup quality": [
+    "Qualité de la configuration",
+    "Calidad de la configuración",
+    "सेटअप की गुणवत्ता"
+  ],
+  "Plan adherence": [
+    "Respect du plan",
+    "Cumplimiento del plan",
+    "योजना का पालन"
+  ],
+  "Execution": [
+    "Exécution",
+    "Ejecución",
+    "क्रियान्वयन"
+  ],
+  "What happens after entry?": [
+    "Et après l’entrée ?",
+    "¿Y después de entrar?",
+    "एंट्री के बाद क्या होगा?"
+  ],
+  "Log your setup in Zenlot and see how well you followed your plan when the trade closes.": [
+    "Consignez votre setup dans Zenlot. À la clôture, vérifiez si vous avez respecté votre plan.",
+    "Registra tu setup en Zenlot y revisa si seguiste tu plan al cerrar la operación.",
+    "Zenlot में अपना सेटअप दर्ज करें और ट्रेड बंद होने पर देखें कि आपने प्लान का कितना पालन किया।"
+  ],
+  "Get Zenlot free": [
+    "Télécharger Zenlot gratuitement",
+    "Descargar Zenlot gratis",
+    "Zenlot मुफ़्त पाएँ"
+  ],
+  "Scan to download": [
+    "Scanner pour télécharger",
+    "Escanea para descargar",
+    "डाउनलोड के लिए स्कैन करें"
+  ],
+  "Scan the code for your phone’s app store.": [
+    "Scannez le code correspondant à la boutique de votre téléphone.",
+    "Escanea el código de la tienda de tu móvil.",
+    "अपने फ़ोन के ऐप स्टोर का कोड स्कैन करें।"
+  ],
+  "Close": [
+    "Fermer",
+    "Cerrar",
+    "बंद करें"
+  ],
+  "Build a trading routine": [
+    "Créez votre routine de trading",
+    "Crea una rutina de trading",
+    "ट्रेडिंग की दिनचर्या बनाएँ"
+  ],
+  "Plan your trade": [
+    "Préparez votre trade",
+    "Planifica tu operación",
+    "ट्रेड की योजना बनाएँ"
+  ],
+  "Choose your risk limit and calculate your position size.": [
+    "Fixez votre limite de risque et calculez la taille de votre position.",
+    "Fija tu límite de riesgo y calcula el tamaño de tu posición.",
+    "जोखिम सीमा तय करें और पोज़िशन का आकार निकालें।"
+  ],
+  "Record what happened": [
+    "Notez ce qui s’est passé",
+    "Registra lo sucedido",
+    "जो हुआ, उसे दर्ज करें"
+  ],
+  "Log the trade, tag your emotions and note which rules you followed.": [
+    "Consignez le trade, vos émotions et les règles que vous avez suivies.",
+    "Registra la operación, etiqueta tus emociones y anota qué reglas seguiste.",
+    "ट्रेड दर्ज करें, भावनाओं को टैग करें और लिखें कि किन नियमों का पालन किया।"
+  ],
+  "Review your decisions": [
+    "Analysez vos décisions",
+    "Revisa tus decisiones",
+    "अपने फ़ैसलों की समीक्षा करें"
+  ],
+  "Read your verdict and look for patterns across trades.": [
+    "Lisez votre verdict et repérez les habitudes qui se répètent.",
+    "Lee el veredicto e identifica patrones entre tus operaciones.",
+    "ट्रेड का नतीजा पढ़ें और अलग-अलग ट्रेड में दोहराए गए पैटर्न पहचानें।"
+  ],
+  "Home": [
+    "Accueil",
+    "Inicio",
+    "होम"
+  ],
+  "Open full calculator": [
+    "Ouvrir le calculateur complet",
+    "Abrir la calculadora completa",
+    "पूरा कैलकुलेटर खोलें"
+  ],
+  "MT4 import guide": [
+    "Guide d’import MT4",
+    "Guía de importación de MT4",
+    "MT4 इम्पोर्ट गाइड"
+  ],
+  "Forex risk calculator": [
+    "Calculateur de risque Forex",
+    "Calculadora de riesgo Forex",
+    "फ़ॉरेक्स जोखिम कैलकुलेटर"
+  ],
+  "Calculate position size, estimated loss and reward to risk for forex, gold and silver.": [
+    "Calculez la taille de position, la perte estimée et le ratio gain/risque pour le Forex, l’or et l’argent.",
+    "Calcula el tamaño de la posición, la pérdida estimada y la relación beneficio/riesgo para divisas, oro y plata.",
+    "फ़ॉरेक्स, सोने और चाँदी के लिए पोज़िशन का आकार, अनुमानित नुकसान और लाभ-जोखिम अनुपात निकालें।"
+  ],
+  "Worked example": [
+    "Exemple de calcul",
+    "Ejemplo de cálculo",
+    "गणना का उदाहरण"
+  ],
+  "How does stop distance change position size?": [
+    "Comment la distance du stop modifie-t-elle la taille de position ?",
+    "¿Cómo influye la distancia al stop en el tamaño de la posición?",
+    "स्टॉप की दूरी से पोज़िशन का आकार कैसे बदलता है?"
+  ],
+  "A 1% risk limit on a USD 10,000 account sets a USD 100 budget. For EUR/USD, one pip is worth USD 10 per standard lot. Divide the budget by the loss per lot, then round down to the lot step.": [
+    "Sur un compte de 10 000 USD, un risque de 1 % représente 100 USD. Pour EUR/USD, un pip vaut 10 USD par lot standard. Divisez le budget par la perte par lot et arrondissez au pas de lot inférieur.",
+    "Con 10.000 USD y un riesgo del 1 %, el límite es 100 USD. En EUR/USD, cada pip vale 10 USD por lote estándar. Divide el límite por la pérdida por lote y redondea hacia abajo al incremento permitido.",
+    "10,000 USD के खाते में 1% जोखिम सीमा का मतलब 100 USD है। EUR/USD में एक मानक लॉट पर एक पिप का मूल्य 10 USD है। सीमा को प्रति लॉट नुकसान से भाग दें और अनुमत लॉट स्टेप तक नीचे की ओर राउंड करें।"
+  ],
+  "Try a different stop below. Your calculator inputs stay unchanged.": [
+    "Testez une autre distance ici sans modifier vos données dans le calculateur.",
+    "Prueba otra distancia aquí sin cambiar los datos de la calculadora.",
+    "यहाँ स्टॉप की दूरी बदलें। कैलकुलेटर में आपके मान नहीं बदलेंगे।"
+  ],
+  "Calculator FAQ": [
+    "Questions sur le calculateur",
+    "Preguntas sobre la calculadora",
+    "कैलकुलेटर के बारे में सवाल"
+  ],
+  "What is a pip?": [
+    "Qu’est-ce qu’un pip ?",
+    "¿Qué es un pip?",
+    "पिप क्या है?"
+  ],
+  "A pip is a unit of price movement. For EUR/USD it is 0.0001. For USD/JPY it is 0.01. Metals use different contract sizes and price increments.": [
+    "Un pip mesure une variation de prix. Il vaut 0,0001 sur EUR/USD et 0,01 sur USD/JPY. Les tailles de contrat et les pas de cotation diffèrent pour les métaux.",
+    "Un pip mide un cambio de precio. Equivale a 0,0001 en EUR/USD y a 0,01 en USD/JPY. Los metales tienen otros tamaños de contrato e incrementos de precio.",
+    "पिप भाव में बदलाव की इकाई है। EUR/USD के लिए यह 0.0001 और USD/JPY के लिए 0.01 है। धातुओं में कॉन्ट्रैक्ट का आकार और भाव की इकाई अलग हैं।"
+  ],
+  "Why does the account currency matter?": [
+    "Pourquoi la devise du compte est-elle importante ?",
+    "¿Por qué importa la divisa de la cuenta?",
+    "खाते की मुद्रा क्यों ज़रूरी है?"
+  ],
+  "The calculator converts the estimated loss from the pair’s quote currency into your account currency. Changing currencies clears the balance so you can enter the correct amount.": [
+    "Le calculateur convertit la perte estimée de la devise de cotation vers celle du compte. Le solde est effacé lors d’un changement de devise pour que vous puissiez saisir le bon montant.",
+    "La calculadora convierte la pérdida estimada de la divisa cotizada a la de tu cuenta. Al cambiar de divisa se borra el saldo para que introduzcas el importe correcto.",
+    "कैलकुलेटर अनुमानित नुकसान को कोट मुद्रा से आपके खाते की मुद्रा में बदलता है। मुद्रा बदलने पर बैलेंस का फ़ील्ड खाली होता है ताकि आप सही राशि दर्ज कर सकें।"
+  ],
+  "What happens if a quote is unavailable?": [
+    "Que faire si le cours est indisponible ?",
+    "¿Qué hago si no hay cotización?",
+    "भाव उपलब्ध न हो तो क्या करें?"
+  ],
+  "Enter your own price or refresh the quote. If conversion is required, you can enter the rate manually. Check the direction of the rate before using it.": [
+    "Saisissez un prix ou actualisez le cours. Vous pouvez saisir le taux de conversion manuellement. Vérifiez le sens de la conversion.",
+    "Introduce tu propio precio o actualiza la cotización. Si necesitas una conversión, puedes indicar el tipo de cambio manualmente. Comprueba el sentido de la conversión.",
+    "भाव दर्ज करें या रीफ़्रेश करें। ज़रूरत हो तो विनिमय दर खुद दर्ज कर सकते हैं। दर की दिशा जाँच लें।"
+  ],
+  "Does the estimate include fees?": [
+    "L’estimation inclut-elle les frais ?",
+    "¿Se incluyen las comisiones?",
+    "क्या अनुमान में शुल्क शामिल है?"
+  ],
+  "No. Spreads, fees, slippage and price gaps can increase the loss. Check your broker’s contract size and lot rules.": [
+    "Non. Spreads, frais, glissement et écarts de cours peuvent augmenter la perte. Vérifiez la taille du contrat et les règles de lot du courtier.",
+    "No. El diferencial, las comisiones, el deslizamiento y los saltos de precio pueden aumentar la pérdida. Consulta el tamaño del contrato y las reglas de lotes de tu bróker.",
+    "नहीं। स्प्रेड, शुल्क, स्लिपेज और भाव के अंतर से नुकसान बढ़ सकता है। ब्रोकर के कॉन्ट्रैक्ट का आकार और लॉट के नियम जाँचें।"
+  ],
+  "Bring your MT4 history into Zenlot.": [
+    "Importez votre historique MT4 dans Zenlot.",
+    "Importa tu historial de MT4 en Zenlot.",
+    "अपना MT4 इतिहास Zenlot में लाएँ।"
+  ],
+  "Start your trading journal with closed trades from an MT4 desktop report. Keep your broker credentials private.": [
+    "Commencez votre journal avec les trades clôturés d’un rapport MT4 pour ordinateur. Gardez vos identifiants de courtage privés.",
+    "Empieza tu diario con las operaciones cerradas de un informe de MT4 para ordenador. No necesitas compartir tus claves del bróker.",
+    "MT4 डेस्कटॉप रिपोर्ट के बंद ट्रेड से जर्नल शुरू करें। ब्रोकर के लॉगिन विवरण निजी रखें।"
+  ],
+  "See the steps": [
+    "Voir les étapes",
+    "Ver los pasos",
+    "चरण देखें"
+  ],
+  "Try a sample import": [
+    "Simuler un import",
+    "Probar una importación",
+    "उदाहरण इम्पोर्ट आज़माएँ"
+  ],
+  "Account History": [
+    "Historique du compte",
+    "Historial de la cuenta",
+    "खाते का इतिहास"
+  ],
+  "Ticket": [
+    "Ticket",
+    "Ticket",
+    "टिकट"
+  ],
+  "Fictional report · 4 closed trades": [
+    "Rapport fictif · 4 trades clôturés",
+    "Informe ficticio · 4 operaciones cerradas",
+    "काल्पनिक रिपोर्ट · 4 बंद ट्रेड"
+  ],
+  "From MT4 to your journal": [
+    "De MT4 à votre journal",
+    "De MT4 a tu diario",
+    "MT4 से आपके जर्नल तक"
+  ],
+  "Interactive example": [
+    "Exemple interactif",
+    "Ejemplo interactivo",
+    "इंटरैक्टिव उदाहरण"
+  ],
+  "Check the broker’s clock and instrument symbols. Zenlot skips tickets it recognises and flags possible matches with trades you entered by hand.": [
+    "Vérifiez l’heure du courtier et les symboles. Zenlot ignore les tickets connus et signale les correspondances possibles avec les trades saisis à la main.",
+    "Comprueba la hora del bróker y los símbolos. Zenlot omite los tickets conocidos y marca posibles coincidencias con operaciones registradas a mano.",
+    "ब्रोकर का समय और इंस्ट्रूमेंट के सिंबल जाँचें। Zenlot पहले से मौजूद टिकट छोड़ देता है और हाथ से दर्ज ट्रेड से संभावित मिलान दिखाता है।"
+  ],
+  "This demo uses fictional trades. Nothing is uploaded or saved.": [
+    "Cette démo utilise des trades fictifs. Aucun fichier n’est envoyé ni enregistré.",
+    "Esta demo usa operaciones ficticias. No se sube ni se guarda nada.",
+    "इस डेमो में काल्पनिक ट्रेड हैं। कुछ भी अपलोड या सेव नहीं होता।"
+  ],
+  "Ready": [
+    "Prêt",
+    "Listo",
+    "तैयार"
+  ],
+  "Duplicate · skipped": [
+    "Doublon · ignoré",
+    "Duplicado · omitido",
+    "डुप्लिकेट · छोड़ा गया"
+  ],
+  "AUD/USD · Possible manual match": [
+    "AUD/USD · Saisie manuelle possible",
+    "AUD/USD · Posible registro manual",
+    "AUD/USD · हाथ से दर्ज ट्रेड से संभावित मिलान"
+  ],
+  "Already logged": [
+    "Déjà enregistré",
+    "Ya registrada",
+    "पहले से दर्ज है"
+  ],
+  "Separate trade": [
+    "Trade distinct",
+    "Otra operación",
+    "अलग ट्रेड"
+  ],
+  "Confirm sample broker time (UTC+2) and symbols": [
+    "Confirmer l’heure fictive du courtier (UTC+2) et les symboles",
+    "Confirmar la hora de ejemplo del bróker (UTC+2) y los símbolos",
+    "उदाहरण में ब्रोकर के समय (UTC+2) और सिंबल की पुष्टि करें"
+  ],
+  "Confirm sample import": [
+    "Valider la simulation",
+    "Confirmar ejemplo",
+    "उदाहरण इम्पोर्ट की पुष्टि करें"
+  ],
+  "Undo sample import": [
+    "Annuler la simulation",
+    "Deshacer el ejemplo",
+    "उदाहरण इम्पोर्ट वापस लें"
+  ],
+  "3 imported · 1 skipped": [
+    "3 importés · 1 ignoré",
+    "3 importadas · 1 omitida",
+    "3 इम्पोर्ट हुए · 1 छोड़ा"
+  ],
+  "2 imported · 2 skipped": [
+    "2 importés · 2 ignorés",
+    "2 importadas · 2 omitidas",
+    "2 इम्पोर्ट हुए · 2 छोड़े"
+  ],
+  "3 ready · 1 skipped": [
+    "3 prêts · 1 ignoré",
+    "3 listas · 1 omitida",
+    "3 तैयार · 1 छोड़ा"
+  ],
+  "2 ready · 2 skipped": [
+    "2 prêts · 2 ignorés",
+    "2 listas · 2 omitidas",
+    "2 तैयार · 2 छोड़े"
+  ],
+  "MT4 import FAQ": [
+    "Questions sur l’import MT4",
+    "Preguntas sobre la importación de MT4",
+    "MT4 इम्पोर्ट के बारे में सवाल"
+  ],
+  "Which files can I use?": [
+    "Quels fichiers puis-je utiliser ?",
+    "¿Qué archivos puedo usar?",
+    "मैं कौन सी फ़ाइलें इस्तेमाल कर सकता हूँ?"
+  ],
+  "Use an original MT4 desktop history report in HTM or HTML format, up to 10 MB. Renaming a CSV, PDF or MT5 report will not convert it.": [
+    "Utilisez le rapport d’historique original de MT4 pour ordinateur au format HTM ou HTML, jusqu’à 10 Mo. Renommer un fichier CSV, PDF ou MT5 ne le convertit pas.",
+    "Usa el informe original de MT4 para ordenador en HTM o HTML de hasta 10 MB. Cambiar el nombre de un CSV, PDF o informe de MT5 no lo convierte.",
+    "MT4 डेस्कटॉप की मूल HTM या HTML हिस्ट्री रिपोर्ट इस्तेमाल करें, अधिकतम 10 MB। CSV, PDF या MT5 रिपोर्ट का नाम बदलने से उसका फ़ॉर्मैट नहीं बदलता।"
+  ],
+  "Do I need my broker password?": [
+    "Faut-il le mot de passe du courtier ?",
+    "¿Necesito mi contraseña del bróker?",
+    "क्या ब्रोकर का पासवर्ड देना होगा?"
+  ],
+  "No. Export a report from MT4 and open it in Zenlot. For the web uploader, use a single-use sign-in code.": [
+    "Non. Exportez le rapport MT4 et ouvrez-le dans Zenlot. Pour l’envoi sur le Web, utilisez un code de connexion à usage unique.",
+    "No. Exporta un informe de MT4 y ábrelo en Zenlot. En la web, usa un código de acceso de un solo uso.",
+    "नहीं। MT4 से रिपोर्ट एक्सपोर्ट करें और Zenlot में खोलें। वेब अपलोड के लिए एक बार इस्तेमाल होने वाला साइन-इन कोड डालें।"
+  ],
+  "Can I reverse an import?": [
+    "Puis-je annuler un import ?",
+    "¿Puedo deshacer una importación?",
+    "क्या मैं इम्पोर्ट वापस ले सकता हूँ?"
+  ],
+  "Open the import receipt in Zenlot and choose Undo.": [
+    "Ouvrez le reçu d’import dans Zenlot et choisissez Annuler.",
+    "Abre el recibo de importación en Zenlot y elige Deshacer.",
+    "Zenlot में इम्पोर्ट रसीद खोलें और वापस लेने का विकल्प चुनें।"
+  ],
+  "Guides": [
+    "Guides",
+    "Guías",
+    "गाइड"
+  ],
+  "Trading journal guides": [
+    "Guides du journal de trading",
+    "Guías del diario de trading",
+    "ट्रेडिंग जर्नल गाइड"
+  ],
+  "Start with one trade. At the end of the week, compare what you planned with what you actually did.": [
+    "Commencez par un trade. En fin de semaine, comparez votre plan à vos décisions réelles.",
+    "Empieza con una operación. Al final de la semana, compara tu plan con lo que hiciste.",
+    "एक ट्रेड से शुरुआत करें। हफ़्ते के अंत में अपनी योजना और अपने फ़ैसलों की तुलना करें।"
+  ],
+  "Write your first journal entry": [
+    "Rédiger votre première entrée",
+    "Escribe tu primera entrada",
+    "जर्नल में पहली एंट्री लिखें"
+  ],
+  "Record the plan, the exit and one decision worth revisiting.": [
+    "Notez le plan, la sortie et une décision à réexaminer.",
+    "Anota el plan, la salida y una decisión que quieras revisar.",
+    "योजना, एग्ज़िट और एक ऐसा फ़ैसला लिखें जिस पर आप दोबारा विचार करना चाहते हैं।"
+  ],
+  "Review a week of trades": [
+    "Faire le bilan de la semaine",
+    "Revisa una semana de operaciones",
+    "हफ़्ते के ट्रेड की समीक्षा करें"
+  ],
+  "Use a simple checklist to separate execution from profit and loss.": [
+    "Utilisez une liste pour distinguer l’exécution du résultat financier.",
+    "Usa una lista para distinguir la ejecución de las ganancias y pérdidas.",
+    "चेकलिस्ट से देखें कि आपने योजना का पालन किया या नहीं, चाहे लाभ हुआ हो या नुकसान।"
+  ],
+  "Export reports to Excel": [
+    "Exporter des rapports vers Excel",
+    "Exporta informes a Excel",
+    "रिपोर्ट Excel में एक्सपोर्ट करें"
+  ],
+  "Choose a date range and preview the sheets in a single workbook.": [
+    "Choisissez une période et prévisualisez les feuilles du classeur.",
+    "Elige un periodo y revisa las hojas de un único libro.",
+    "एक तारीख़ सीमा चुनें और एक वर्कबुक में शीट का प्रीव्यू देखें।"
+  ],
+  "Excel reports": [
+    "Rapports Excel",
+    "Informes de Excel",
+    "Excel रिपोर्ट"
+  ],
+  "Get started": [
+    "Premiers pas",
+    "Primeros pasos",
+    "शुरुआत करें"
+  ],
+  "Weekly review": [
+    "Bilan hebdomadaire",
+    "Revisión semanal",
+    "साप्ताहिक समीक्षा"
+  ],
+  "Before the trade": [
+    "Avant le trade",
+    "Antes de operar",
+    "ट्रेड से पहले"
+  ],
+  "Write down the setup, entry, stop, target and risk limit before the outcome can change your memory of the plan.": [
+    "Notez le contexte, l’entrée, le stop, l’objectif et la limite de risque avant que le résultat n’influence votre souvenir du plan.",
+    "Anota el contexto, la entrada, el stop, el objetivo y el límite de riesgo antes de que el resultado cambie tu recuerdo del plan.",
+    "नतीजा आपकी याद को प्रभावित करे उससे पहले सेटअप, एंट्री, स्टॉप, लक्ष्य और जोखिम सीमा लिख लें।"
+  ],
+  "After the exit": [
+    "Après la sortie",
+    "Después de salir",
+    "एग्ज़िट के बाद"
+  ],
+  "Keep the original note. Add a reflection with the actual exit, how you felt and whether you followed the plan.": [
+    "Gardez la note initiale. Ajoutez une réflexion sur la sortie réelle, votre ressenti et le respect du plan.",
+    "Conserva la nota inicial. Añade una reflexión sobre la salida real, cómo te sentiste y si seguiste el plan.",
+    "मूल नोट रखें। वास्तविक एग्ज़िट, उस समय की भावना और योजना के पालन पर एक टिप्पणी जोड़ें।"
+  ],
+  "Example entry": [
+    "Exemple de note",
+    "Ejemplo de entrada",
+    "उदाहरण"
+  ],
+  "EUR/USD · Buy · 1.0850 → 1.0860": [
+    "EUR/USD · Achat · 1,0850 → 1,0860",
+    "EUR/USD · Compra · 1,0850 → 1,0860",
+    "EUR/USD · खरीद · 1.0850 → 1.0860"
+  ],
+  "I planned a stop at 1.0835 and a target at 1.0870. I closed at 1.0860 when I felt anxious. Neither exit condition had been met.": [
+    "Mon stop était à 1,0835 et mon objectif à 1,0870. Par inquiétude, j’ai clôturé à 1,0860. Aucune des deux conditions de sortie n’était remplie.",
+    "Mi stop era 1,0835 y mi objetivo 1,0870. Cerré en 1,0860 por ansiedad. No se cumplía ninguna de las dos condiciones de salida.",
+    "मेरा स्टॉप 1.0835 और लक्ष्य 1.0870 था। घबराहट में मैंने 1.0860 पर ट्रेड बंद कर दिया। एग्ज़िट की कोई भी शर्त पूरी नहीं हुई थी।"
+  ],
+  "Which tag fits this trade?": [
+    "Quelle étiquette convient à ce trade ?",
+    "¿Qué etiqueta corresponde a esta operación?",
+    "कौन सा टैग इस ट्रेड पर लागू होता है?"
+  ],
+  "Early exit": [
+    "Sortie anticipée",
+    "Salida anticipada",
+    "जल्दी एग्ज़िट"
+  ],
+  "Followed plan": [
+    "Plan respecté",
+    "Seguí el plan",
+    "योजना का पालन किया"
+  ],
+  "The trade made money, but the exit came before either planned level. Tagging it as an early exit makes it easier to find next week.": [
+    "Le trade est gagnant, mais la sortie précède les deux seuils prévus. L’étiquette « Sortie anticipée » facilitera la recherche la semaine prochaine.",
+    "La operación fue rentable, pero se cerró antes de alcanzar los niveles previstos. La etiqueta «Salida anticipada» te ayudará a encontrarla la próxima semana.",
+    "ट्रेड में लाभ हुआ, लेकिन एग्ज़िट दोनों तय स्तरों से पहले हुई। जल्दी एग्ज़िट का टैग लगाने से अगले हफ़्ते इसे ढूँढना आसान होगा।"
+  ],
+  "Check the exit rule again. A profit alone cannot tell you whether you followed the plan.": [
+    "Relisez la règle de sortie. Un gain seul ne prouve pas que vous avez suivi le plan.",
+    "Revisa la regla de salida. Una ganancia por sí sola no indica si seguiste el plan.",
+    "एग्ज़िट का नियम फिर देखें। सिर्फ़ लाभ से योजना के पालन का पता नहीं चलता।"
+  ],
+  "What should I write if nothing unusual happened?": [
+    "Que noter si rien de particulier ne s’est passé ?",
+    "¿Qué anoto si no ocurrió nada especial?",
+    "अगर कुछ खास नहीं हुआ तो क्या लिखूँ?"
+  ],
+  "Name the rule you followed and the event that triggered your exit. Routine trades give you a baseline for comparison.": [
+    "Notez la règle suivie et le déclencheur de la sortie. Les trades habituels servent de point de comparaison.",
+    "Anota la regla que seguiste y qué provocó la salida. Las operaciones habituales sirven de referencia.",
+    "वह नियम और घटना लिखें जिसके आधार पर आपने एग्ज़िट ली। सामान्य ट्रेड तुलना में मदद करते हैं।"
+  ],
+  "Pick one question": [
+    "Choisissez une question",
+    "Elige una pregunta",
+    "एक सवाल चुनें"
+  ],
+  "Did I close early more often than I thought? Start with closed trades from the same week. Check for missing entries and duplicates before counting.": [
+    "Ai-je clôturé trop tôt plus souvent que prévu ? Prenez les trades clôturés dans la même semaine. Vérifiez les oublis et les doublons avant de compter.",
+    "¿Cerré antes de tiempo más veces de lo que creía? Reúne las operaciones cerradas en la misma semana. Revisa omisiones y duplicados antes de contar.",
+    "क्या मैंने अपनी सोच से ज़्यादा बार जल्दी एग्ज़िट ली? एक ही हफ़्ते में बंद ट्रेड देखें। गिनने से पहले छूटे हुए और डुप्लिकेट ट्रेड जाँचें।"
+  ],
+  "Count decisions": [
+    "Comptez les décisions",
+    "Cuenta decisiones",
+    "फ़ैसले गिनें"
+  ],
+  "Suppose you closed eight trades. Two have no exit notes. Of the six you can assess, three closed early. Record “3 of 6 reviewed” and mark the other two as unknown.": [
+    "Sur huit trades clôturés, deux n’ont pas de note de sortie. Sur les six évaluables, trois ont été clôturés trop tôt. Notez « 3 sur 6 examinés » et classez les deux autres comme inconnus.",
+    "De ocho operaciones cerradas, dos no tienen notas de salida. De las seis evaluables, tres se cerraron antes de tiempo. Escribe «3 de 6 revisadas» y marca las otras dos como desconocidas.",
+    "आठ बंद ट्रेड में से दो में एग्ज़िट के नोट नहीं हैं। बाकी छह में से तीन जल्दी बंद हुए। लिखें “समीक्षा किए गए 6 में से 3” और दो को अज्ञात रखें।"
+  ],
+  "Review checklist": [
+    "Liste de vérification",
+    "Lista de revisión",
+    "समीक्षा चेकलिस्ट"
+  ],
+  "Check dates and duplicate tickets": [
+    "Vérifier les dates et les tickets en double",
+    "Revisar fechas y tickets duplicados",
+    "तारीख़ें और डुप्लिकेट टिकट जाँचें"
+  ],
+  "Compare planned and actual exits": [
+    "Comparer sorties prévues et réelles",
+    "Comparar salidas previstas y reales",
+    "तय और वास्तविक एग्ज़िट की तुलना करें"
+  ],
+  "Mark missing notes as unknown": [
+    "Signaler les notes manquantes",
+    "Marcar las notas ausentes como desconocidas",
+    "छूटे नोट को अज्ञात मानें"
+  ],
+  "Write one question for next week": [
+    "Noter une question pour la semaine prochaine",
+    "Escribir una pregunta para la próxima semana",
+    "अगले हफ़्ते के लिए एक सवाल लिखें"
+  ],
+  "What can I learn from one week?": [
+    "Que peut m’apprendre une semaine ?",
+    "¿Qué puedo aprender en una semana?",
+    "एक हफ़्ते से क्या सीख सकते हैं?"
+  ],
+  "Treat the count as a starting point. Next week, record the reason for each exit and see whether the same pattern appears again.": [
+    "Prenez ce chiffre comme point de départ. La semaine prochaine, notez le motif de chaque sortie et cherchez si le même schéma se répète.",
+    "Usa la cifra como punto de partida. La próxima semana anota el motivo de cada salida y observa si se repite el patrón.",
+    "गिनती को शुरुआत मानें। अगले हफ़्ते हर एग्ज़िट का कारण लिखें और देखें कि क्या वही पैटर्न फिर दिखता है।"
+  ],
+  "Workbook preview": [
+    "Aperçu du classeur",
+    "Vista previa del libro",
+    "वर्कबुक प्रीव्यू"
+  ],
+  "Trade history": [
+    "Historique des trades",
+    "Historial de operaciones",
+    "ट्रेड इतिहास"
+  ],
+  "Journal": [
+    "Journal",
+    "Diario",
+    "जर्नल"
+  ],
+  "Calendar": [
+    "Calendrier",
+    "Calendario",
+    "कैलेंडर"
+  ],
+  "Analytics": [
+    "Analyses",
+    "Análisis",
+    "विश्लेषण"
+  ],
+  "From date": [
+    "Date de début",
+    "Fecha inicial",
+    "शुरुआत की तारीख़"
+  ],
+  "To date": [
+    "Date de fin",
+    "Fecha final",
+    "अंतिम तारीख़"
+  ],
+  "Choose at least one report.": [
+    "Choisissez au moins un rapport.",
+    "Elige al menos un informe.",
+    "कम से कम एक रिपोर्ट चुनें।"
+  ],
+  "Check the start and end dates.": [
+    "Vérifiez les dates de début et de fin.",
+    "Comprueba las fechas de inicio y fin.",
+    "शुरुआत और अंत की तारीख़ें जाँचें।"
+  ],
+  "Preview only. No file is created and no email is sent.": [
+    "Aperçu uniquement. Aucun fichier créé ni e-mail envoyé.",
+    "Solo vista previa. No se crea ningún archivo ni se envía ningún correo.",
+    "सिर्फ़ प्रीव्यू। कोई फ़ाइल नहीं बनेगी और ईमेल नहीं भेजा जाएगा।"
+  ],
+  "Which sheets do you need?": [
+    "Quelles feuilles choisir ?",
+    "¿Qué hojas necesitas?",
+    "कौन सी शीट चाहिए?"
+  ],
+  "For an exit review, pair trade history with your journal for the same week. Add the calendar to compare days or analytics to see the bigger picture.": [
+    "Pour analyser vos sorties, associez l’historique au journal de la même semaine. Ajoutez le calendrier pour comparer les jours ou les analyses pour une vue globale.",
+    "Para revisar las salidas, combina el historial con el diario de la misma semana. Añade el calendario para comparar días o los análisis para ver el conjunto.",
+    "एग्ज़िट की समीक्षा के लिए उसी हफ़्ते का ट्रेड इतिहास और जर्नल चुनें। दिनों की तुलना के लिए कैलेंडर या समग्र जानकारी के लिए विश्लेषण जोड़ें।"
+  ],
+  "One workbook, one sheet per report": [
+    "Un classeur, une feuille par rapport",
+    "Un libro, una hoja por informe",
+    "एक वर्कबुक, हर रिपोर्ट की अलग शीट"
+  ],
+  "In Profile, open Export reports. Select reports and dates, then tap Email my export. Zenlot sends a download link to your verified account email. It expires after 24 hours.": [
+    "Dans Profil, ouvrez Exporter des rapports. Choisissez les rapports et les dates, puis demandez l’envoi par e-mail. Zenlot envoie un lien valable 24 heures à l’adresse vérifiée de votre compte.",
+    "En Perfil, abre Exportar informes. Elige los informes y las fechas y solicita el envío. Zenlot envía un enlace válido durante 24 horas al correo verificado de tu cuenta.",
+    "प्रोफ़ाइल में रिपोर्ट एक्सपोर्ट करें खोलें। रिपोर्ट और तारीख़ें चुनें और ईमेल का विकल्प दबाएँ। Zenlot आपके खाते के सत्यापित ईमेल पर 24 घंटे के लिए मान्य लिंक भेजता है।"
+  ],
+  "What if the link expires or the report is too large?": [
+    "Et si le lien expire ou si le rapport est trop volumineux ?",
+    "¿Y si el enlace caduca o el informe es demasiado grande?",
+    "लिंक की अवधि समाप्त हो जाए या रिपोर्ट बहुत बड़ी हो तो क्या करें?"
+  ],
+  "Request a fresh export for an expired link. For a large report, try a shorter period or select fewer sheets.": [
+    "Si le lien expire, demandez un nouvel export. Pour un rapport volumineux, réduisez la période ou choisissez moins de feuilles.",
+    "Si el enlace caduca, solicita otra exportación. Para informes grandes, acorta el periodo o elige menos hojas.",
+    "लिंक की अवधि समाप्त होने पर दोबारा एक्सपोर्ट का अनुरोध करें। बड़ी रिपोर्ट के लिए छोटी अवधि या कम शीट चुनें।"
+  ],
+  "More guides": [
+    "Autres guides",
+    "Más guías",
+    "और गाइड"
+  ],
+  "Explore the tools": [
+    "Découvrir les outils",
+    "Explora las herramientas",
+    "टूल देखें"
+  ],
+  "Link": [
+    "Associer",
+    "Vincular",
+    "लिंक करें"
+  ],
+  "Keep both": [
+    "Garder les deux",
+    "Conservar ambas",
+    "दोनों रखें"
+  ],
+  "Skip": [
+    "Ignorer",
+    "Omitir",
+    "छोड़ें"
+  ],
+  "Link keeps your journal and uses the broker’s result. Keep both for distinct trades, or skip the report row to leave your entry unchanged.": [
+    "Associer conserve le journal et reprend le résultat du courtier. Gardez les deux pour des trades distincts ou ignorez la ligne pour préserver votre saisie.",
+    "Vincular conserva tu diario y usa el resultado del bróker. Conserva ambas si son distintas u omite la fila para dejar tu entrada intacta.",
+    "लिंक करने से जर्नल सुरक्षित रहता है और ब्रोकर का नतीजा इस्तेमाल होता है। अलग ट्रेड हों तो दोनों रखें, या एंट्री अपरिवर्तित रखने के लिए पंक्ति छोड़ें।"
+  ],
+  "2 new · 1 linked · 1 skipped": [
+    "2 nouveaux · 1 associé · 1 ignoré",
+    "2 nuevas · 1 vinculada · 1 omitida",
+    "2 नए · 1 लिंक · 1 छोड़ा"
+  ],
+  "2 imported · 1 linked · 1 skipped": [
+    "2 importés · 1 associé · 1 ignoré",
+    "2 importadas · 1 vinculada · 1 omitida",
+    "2 इम्पोर्ट · 1 लिंक · 1 छोड़ा"
+  ],
+  "Choose an upload method": [
+    "Choisissez le mode d’envoi",
+    "Elige cómo subir el archivo",
+    "अपलोड का तरीका चुनें"
+  ],
+  "On your phone, open Profile → Import history. On a computer, sign in to the web uploader with your Zenlot account. Return to Import history in the app to review the report.": [
+    "Sur téléphone, ouvrez Profil → Historique des imports. Sur ordinateur, connectez-vous à l’outil d’envoi avec votre compte Zenlot. Revenez dans l’historique de l’app pour vérifier le rapport.",
+    "En el móvil, abre Perfil → Historial de importaciones. En el ordenador, accede a la web de carga con tu cuenta de Zenlot. Vuelve al historial en la app para revisar el informe.",
+    "फ़ोन पर प्रोफ़ाइल → इम्पोर्ट इतिहास खोलें। कंप्यूटर पर अपने Zenlot खाते से वेब अपलोडर में साइन इन करें। रिपोर्ट जाँचने के लिए ऐप में इम्पोर्ट इतिहास पर लौटें।"
+  ],
+  "Link the account and verify the broker clock before confirming. Importing history leaves your live balance, exposure and drawdown unchanged.": [
+    "Associez le compte et vérifiez l’heure du courtier avant de confirmer. L’import ne change ni votre solde actuel, ni votre exposition, ni votre drawdown.",
+    "Vincula la cuenta y comprueba la hora del bróker antes de confirmar. La importación no modifica el saldo actual, la exposición ni el drawdown.",
+    "पुष्टि से पहले खाता लिंक करें और ब्रोकर का समय जाँचें। इतिहास इम्पोर्ट करने से मौजूदा बैलेंस, एक्सपोज़र और ड्रॉडाउन नहीं बदलते।"
+  ],
+  "No. Use your Zenlot account for the web uploader, or open it from the app with a single-use code.": [
+    "Non. Utilisez votre compte Zenlot sur le site ou ouvrez-le depuis l’app avec un code à usage unique.",
+    "No. Usa tu cuenta de Zenlot en la web o ábrela desde la app con un código de un solo uso.",
+    "नहीं। वेब अपलोडर पर Zenlot खाते से साइन इन करें या ऐप से एक बार इस्तेमाल होने वाले कोड से खोलें।"
+  ],
+  "Open the receipt and choose Undo import. Review the changes first. Trades edited since the import are kept.": [
+    "Ouvrez le reçu et choisissez Annuler l’import. Vérifiez les changements. Les trades modifiés depuis l’import sont conservés.",
+    "Abre el recibo y elige Deshacer importación. Revisa los cambios. Se conservan las operaciones editadas después de importar.",
+    "रसीद खोलकर इम्पोर्ट वापस लें चुनें। पहले बदलाव जाँचें। इम्पोर्ट के बाद संपादित ट्रेड सुरक्षित रहते हैं।"
+  ],
+  "Choose how to handle the AUD/USD match.": [
+    "Choisissez comment traiter la correspondance AUD/USD.",
+    "Decide cómo tratar la coincidencia de AUD/USD.",
+    "AUD/USD के मिलान के लिए विकल्प चुनें।"
+  ],
+  "Confirm the sample account, broker time (UTC+2) and symbols": [
+    "Confirmer le compte fictif, l’heure du courtier (UTC+2) et les symboles",
+    "Confirmar la cuenta de ejemplo, la hora del bróker (UTC+2) y los símbolos",
+    "उदाहरण के खाते, ब्रोकर के समय (UTC+2) और सिंबल की पुष्टि करें"
+  ],
+  "View the app’s duplicate review": [
+    "Voir les doublons dans l’app",
+    "Ver la revisión de duplicados en la app",
+    "ऐप में डुप्लिकेट की समीक्षा देखें"
+  ],
+  "Possible duplicates in the Zenlot import review": [
+    "Doublons possibles dans Zenlot",
+    "Posibles duplicados en Zenlot",
+    "Zenlot में संभावित डुप्लिकेट"
+  ],
+  "Try a sample workbook": [
+    "Essayer un exemple de classeur",
+    "Prueba un libro de ejemplo",
+    "वर्कबुक का उदाहरण आज़माएँ"
+  ],
+  "Dates include both endpoints. This preview uses your device’s time zone. Zenlot uses the time zone in your profile.": [
+    "Les deux dates sont incluses. L’aperçu utilise le fuseau horaire de votre appareil et Zenlot celui de votre profil.",
+    "Se incluyen ambas fechas. La vista previa usa la zona horaria del dispositivo y Zenlot la del perfil.",
+    "दोनों तारीख़ें शामिल हैं। प्रीव्यू में डिवाइस का समय क्षेत्र और Zenlot में प्रोफ़ाइल का समय क्षेत्र इस्तेमाल होता है।"
+  ],
+  "Review an MT4 import": [
+    "Vérifier un import MT4",
+    "Revisar una importación MT4",
+    "MT4 इम्पोर्ट की समीक्षा करें"
+  ],
+  "Compare possible duplicates before you import. Link a match to keep your notes and use the broker’s result.": [
+    "Comparez les doublons possibles avant l’import. Associez le trade pour conserver vos notes et utiliser le résultat du courtier.",
+    "Compara posibles duplicados antes de importar. Vincula una coincidencia para conservar tus notas y usar el resultado del bróker.",
+    "इम्पोर्ट से पहले संभावित डुप्लिकेट देखें। अपने नोट रखने और ब्रोकर का नतीजा इस्तेमाल करने के लिए ट्रेड लिंक करें।"
+  ],
+  "Choose trade history, journal, calendar or analytics. Your account email receives a 24-hour link to one Excel workbook.": [
+    "Choisissez l’historique, le journal, le calendrier ou les analyses. Un lien vers le classeur Excel valable 24 heures est envoyé à l’adresse de votre compte.",
+    "Elige historial, diario, calendario o análisis. Recibirás en el correo de tu cuenta un enlace al libro de Excel válido durante 24 horas.",
+    "ट्रेड इतिहास, जर्नल, कैलेंडर या विश्लेषण चुनें। आपके खाते के ईमेल पर एक Excel वर्कबुक का लिंक मिलेगा जो 24 घंटे मान्य होगा।"
+  ],
+  "Can I export my journal to Excel?": [
+    "Puis-je exporter mon journal vers Excel ?",
+    "¿Puedo exportar mi diario a Excel?",
+    "क्या मैं अपना जर्नल Excel में एक्सपोर्ट कर सकता हूँ?"
+  ],
+  "Improve your trading decisions.": [
+    "Améliorez vos décisions de trading.",
+    "Mejora tus decisiones de trading.",
+    "अपने ट्रेडिंग फ़ैसले बेहतर बनाएँ।"
+  ],
+  "Calculate your position size, import your MT4 history and discover which trading habits are helping or hurting your performance.": [
+    "Calculez la taille de votre position, importez votre historique MT4 et repérez les habitudes qui améliorent ou pénalisent vos résultats.",
+    "Calcula el tamaño de tu posición, importa tu historial de MT4 y descubre qué hábitos ayudan o perjudican tu rendimiento.",
+    "पोज़िशन साइज़ की गणना करें, MT4 इतिहास इम्पोर्ट करें और जानें कि कौन सी आदतें आपके प्रदर्शन को बेहतर या ख़राब करती हैं।"
+  ],
+  "Free on iOS and Android": [
+    "Gratuit sur iOS et Android",
+    "Gratis en iOS y Android",
+    "iOS और Android पर मुफ़्त"
+  ],
+  "No broker password required": [
+    "Sans mot de passe du courtier",
+    "Sin contraseña del bróker",
+    "ब्रोकर का पासवर्ड नहीं चाहिए"
+  ],
+  "Product": [
+    "Produit",
+    "Producto",
+    "प्रोडक्ट"
+  ],
+  "Resources": [
+    "Ressources",
+    "Recursos",
+    "संसाधन"
+  ],
+  "Help & privacy": [
+    "Aide et confidentialité",
+    "Ayuda y privacidad",
+    "सहायता और गोपनीयता"
+  ],
+  "Review this trade": [
+    "Évaluer ce trade",
+    "Evaluar esta operación",
+    "इस ट्रेड की समीक्षा करें"
+  ],
+  "A profitable trade can still be a bad decision.": [
+    "Un trade gagnant peut cacher une mauvaise décision.",
+    "Una operación rentable puede ser una mala decisión.",
+    "लाभ वाला ट्रेड भी ग़लत फ़ैसला हो सकता है।"
+  ],
+  "The plan was to wait for a reversal and a chart pattern. Pick a day, then change the entry or outcome.": [
+    "Le plan prévoyait d’attendre un retournement et une figure graphique. Choisissez un jour, puis modifiez l’entrée ou le résultat.",
+    "El plan era esperar un giro y un patrón gráfico. Elige un día y cambia la entrada o el resultado.",
+    "योजना थी कि रुझान पलटने और चार्ट पर पैटर्न बनने का इंतज़ार करें। कोई दिन चुनें, फिर एंट्री या नतीजा बदलें।"
+  ],
+  "Explore Trade Verdict": [
+    "Découvrir le verdict",
+    "Explorar el veredicto",
+    "ट्रेड का आकलन देखें"
+  ],
+  "Original trade": [
+    "Trade initial",
+    "Operación original",
+    "मूल ट्रेड"
+  ],
+  "What if…": [
+    "Et si…",
+    "¿Y si…?",
+    "अगर ऐसा हो तो…"
+  ],
+  "Early close": [
+    "Clôture anticipée",
+    "Cierre anticipado",
+    "जल्दी बंद"
+  ],
+  "How the score works": [
+    "Comprendre la note",
+    "Cómo funciona la puntuación",
+    "स्कोर कैसे बनता है"
+  ],
+  "Did the reversal and chart pattern support the entry?": [
+    "Le retournement et la figure confirmaient-ils l’entrée ?",
+    "¿El giro y el patrón gráfico confirmaban la entrada?",
+    "क्या रिवर्सल और चार्ट पैटर्न ने एंट्री की पुष्टि की?"
+  ],
+  "Did you wait for the conditions you set before entering?": [
+    "Avez-vous attendu les conditions prévues avant d’entrer ?",
+    "¿Esperaste las condiciones previstas antes de entrar?",
+    "क्या आपने एंट्री की तय शर्तों का इंतज़ार किया?"
+  ],
+  "How did you enter, manage the stop and close the trade?": [
+    "Comment avez-vous géré l’entrée, le stop et la sortie ?",
+    "¿Cómo gestionaste la entrada, el stop y la salida?",
+    "आपने एंट्री, स्टॉप और एग्ज़िट कैसे संभाले?"
+  ],
+  "One trade is a starting point. Review several trades in Behavioural Insights to spot recurring decisions.": [
+    "Un trade est un point de départ. Comparez plusieurs trades dans l’analyse comportementale pour repérer les décisions récurrentes.",
+    "Una operación es el comienzo. Revisa varias en el análisis de comportamiento para descubrir decisiones repetidas.",
+    "एक ट्रेड से शुरुआत करें। बार-बार लिए गए फ़ैसले पहचानने के लिए व्यवहार विश्लेषण में कई ट्रेड देखें।"
+  ],
+  "Your trading history belongs to you.": [
+    "Votre historique vous appartient.",
+    "Tu historial de trading te pertenece.",
+    "आपका ट्रेड इतिहास आपका है।"
+  ],
+  "Zenlot records trades and never places orders. Import a report without sharing your broker password, export your records to Excel or request account deletion.": [
+    "Zenlot enregistre vos trades sans passer d’ordres. Importez un rapport sans communiquer le mot de passe de votre courtier, exportez vos données vers Excel ou demandez la suppression du compte.",
+    "Zenlot registra operaciones sin enviar órdenes. Importa sin compartir la contraseña del bróker, exporta a Excel o solicita eliminar tu cuenta.",
+    "Zenlot ट्रेड दर्ज करता है और ऑर्डर नहीं लगाता। ब्रोकर का पासवर्ड दिए बिना रिपोर्ट इम्पोर्ट करें, रिकॉर्ड Excel में एक्सपोर्ट करें या खाता हटाने का अनुरोध करें।"
+  ],
+  "Potential profit at target": [
+    "Gain potentiel à l’objectif",
+    "Beneficio potencial en el objetivo",
+    "लक्ष्य पर संभावित लाभ"
+  ],
+  "Copy setup": [
+    "Copier les paramètres",
+    "Copiar configuración",
+    "सेटअप कॉपी करें"
+  ],
+  "Copy results": [
+    "Copier les résultats",
+    "Copiar resultados",
+    "नतीजे कॉपी करें"
+  ],
+  "Copied": [
+    "Copié",
+    "Copiado",
+    "कॉपी हुआ"
+  ],
+  "Select and copy": [
+    "Sélectionner et copier",
+    "Selecciona y copia",
+    "चुनें और कॉपी करें"
+  ],
+  "You’ve calculated your risk. Now track the outcome.": [
+    "Vous avez calculé votre risque. Suivez maintenant le résultat.",
+    "Ya calculaste tu riesgo. Ahora registra el resultado.",
+    "आपने जोखिम की गणना कर ली है। अब नतीजा दर्ज करें।"
+  ],
+  "Record the trade in Zenlot and check whether you followed your plan when it closes.": [
+    "Enregistrez le trade dans Zenlot et vérifiez à la clôture si vous avez respecté votre plan.",
+    "Registra la operación en Zenlot y comprueba al cerrarla si seguiste tu plan.",
+    "Zenlot में ट्रेड दर्ज करें और बंद होने पर देखें कि आपने योजना का पालन किया या नहीं।"
+  ],
+  "Sample price": [
+    "Prix fictif",
+    "Precio de ejemplo",
+    "उदाहरण भाव"
+  ],
+  "Live quote": [
+    "Cours en direct",
+    "Cotización en vivo",
+    "लाइव भाव"
+  ],
+  "Manual price": [
+    "Prix manuel",
+    "Precio manual",
+    "मैन्युअल भाव"
+  ],
+  "Last quote": [
+    "Dernier cours",
+    "Última cotización",
+    "पिछला भाव"
+  ],
+  "Quote unavailable": [
+    "Cours indisponible",
+    "Cotización no disponible",
+    "भाव उपलब्ध नहीं"
+  ],
+  "1,500+ instruments · 9 account currencies": [
+    "Plus de 1 500 instruments · 9 devises de compte",
+    "Más de 1500 instrumentos · 9 divisas de cuenta",
+    "1,500 से अधिक इंस्ट्रूमेंट · 9 खाता मुद्राएँ"
+  ],
+  "Zoom in": [
+    "Agrandir",
+    "Ampliar",
+    "बड़ा करें"
+  ],
+  "Previous screenshot": [
+    "Capture précédente",
+    "Captura anterior",
+    "पिछली स्क्रीन"
+  ],
+  "Next screenshot": [
+    "Capture suivante",
+    "Captura siguiente",
+    "अगली स्क्रीन"
+  ],
+  "Skip to content": [
+    "Aller au contenu",
+    "Ir al contenido",
+    "सामग्री पर जाएँ"
+  ],
+  "Import troubleshooting": [
+    "Résoudre les problèmes d’import",
+    "Solucionar problemas de importación",
+    "इम्पोर्ट की समस्याएँ"
+  ],
+  "Why are some trades missing?": [
+    "Pourquoi manque-t-il des trades ?",
+    "¿Por qué faltan operaciones?",
+    "कुछ ट्रेड क्यों नहीं दिख रहे?"
+  ],
+  "Check All History in MT4. Only closed trades are imported. Review duplicate tickets, unresolved matches and unmapped symbols in the receipt.": [
+    "Vérifiez Tout l’historique dans MT4. Seuls les trades clôturés sont importés. Consultez les doublons, les correspondances en attente et les symboles inconnus dans le reçu.",
+    "Selecciona Todo el historial en MT4. Solo se importan operaciones cerradas. Revisa duplicados, coincidencias pendientes y símbolos sin asignar en el recibo.",
+    "MT4 में पूरा इतिहास चुनें। सिर्फ़ बंद ट्रेड इम्पोर्ट होते हैं। रसीद में डुप्लिकेट, लंबित मिलान और बिना मैप किए सिंबल जाँचें।"
+  ],
+  "Why do the times look wrong?": [
+    "Pourquoi les heures sont-elles décalées ?",
+    "¿Por qué no coinciden las horas?",
+    "समय अलग क्यों दिखता है?"
+  ],
+  "Compare a known trade with the broker clock in the preview. Correct the time setting before confirming.": [
+    "Comparez un trade connu à l’horloge du courtier dans l’aperçu. Corrigez l’heure avant de confirmer.",
+    "Compara una operación conocida con el reloj del bróker en la vista previa. Corrige la hora antes de confirmar.",
+    "प्रीव्यू में किसी परिचित ट्रेड को ब्रोकर की घड़ी से मिलाएँ। पुष्टि से पहले समय ठीक करें।"
+  ],
+  "Phone": [
+    "Téléphone",
+    "Teléfono",
+    "फ़ोन"
+  ],
+  "Computer": [
+    "Ordinateur",
+    "Ordenador",
+    "कंप्यूटर"
+  ],
+  "Open Profile → Import history, then select the original report on your phone.": [
+    "Ouvrez Profil → Historique des imports et choisissez le rapport original sur votre téléphone.",
+    "Abre Perfil → Historial de importaciones y elige el informe original en tu teléfono.",
+    "प्रोफ़ाइल → इम्पोर्ट इतिहास खोलें और फ़ोन पर मूल रिपोर्ट चुनें।"
+  ],
+  "Sign in to the web uploader with Zenlot. Upload the file, then review it in Import history on your phone.": [
+    "Connectez-vous avec Zenlot sur le site d’envoi. Envoyez le fichier, puis vérifiez-le dans l’historique des imports sur votre téléphone.",
+    "Accede al cargador web con Zenlot. Sube el archivo y revísalo en el historial de importaciones del móvil.",
+    "Zenlot से वेब अपलोडर में साइन इन करें। फ़ाइल अपलोड करें और फ़ोन पर इम्पोर्ट इतिहास में उसकी समीक्षा करें।"
+  ],
+  "Sample rows · Fictional data": [
+    "Exemples · Données fictives",
+    "Ejemplos · Datos ficticios",
+    "उदाहरण · काल्पनिक डेटा"
+  ],
+  "Note": [
+    "Note",
+    "Nota",
+    "नोट"
+  ],
+  "Date": [
+    "Date",
+    "Fecha",
+    "तारीख़"
+  ],
+  "Trades": [
+    "Trades",
+    "Operaciones",
+    "ट्रेड"
+  ],
+  "Wins": [
+    "Gains",
+    "Ganadoras",
+    "लाभ वाले ट्रेड"
+  ],
+  "Win rate": [
+    "Taux de réussite",
+    "Tasa de aciertos",
+    "जीत दर"
+  ],
+  "Waited for confirmation": [
+    "Confirmation attendue",
+    "Esperé la confirmación",
+    "पुष्टि की प्रतीक्षा की"
+  ],
+  "Download sample workbook": [
+    "Télécharger le classeur exemple",
+    "Descargar libro de ejemplo",
+    "उदाहरण वर्कबुक डाउनलोड करें"
+  ],
+  "These choices only affect the preview. The sample download includes all four sheets with fictional data.": [
+    "Ces choix ne modifient que l’aperçu. Le fichier proposé contient les quatre feuilles avec des données fictives.",
+    "Estas opciones solo afectan a la vista previa. La descarga incluye las cuatro hojas con datos ficticios.",
+    "ये विकल्प सिर्फ़ प्रीव्यू बदलते हैं। डाउनलोड में काल्पनिक डेटा वाली चारों शीट शामिल हैं।"
+  ],
+  "See the Zenlot app": [
+    "Voir l’application Zenlot",
+    "Ver la app de Zenlot",
+    "Zenlot ऐप देखें"
+  ],
+  "Put your trading plan into practice.": [
+    "Passez de votre plan à la pratique.",
+    "Pon en práctica tu plan de trading.",
+    "अपनी ट्रेडिंग योजना पर अमल करें।"
+  ],
+  "Calculate your risk, record your trades and review your decisions with Zenlot.": [
+    "Calculez votre risque, consignez vos trades et évaluez vos décisions avec Zenlot.",
+    "Calcula el riesgo, registra tus operaciones y revisa tus decisiones con Zenlot.",
+    "Zenlot में जोखिम की गणना करें, ट्रेड दर्ज करें और अपने फ़ैसलों की समीक्षा करें।"
+  ],
+  "Original plan": [
+    "Plan initial",
+    "Plan original",
+    "मूल योजना"
+  ],
+  "Stop": [
+    "Stop",
+    "Stop",
+    "स्टॉप"
+  ],
+  "Target": [
+    "Objectif",
+    "Objetivo",
+    "लक्ष्य"
+  ],
+  "Preview the sheets": [
+    "Aperçu des feuilles",
+    "Vista previa de las hojas",
+    "शीट का प्रीव्यू"
+  ],
+  "Explore the sample data": [
+    "Explorer les données fictives",
+    "Explora los datos ficticios",
+    "नमूना डेटा देखें"
+  ],
+  "How to export your data": [
+    "Comment exporter vos données",
+    "Cómo exportar tus datos",
+    "अपना डेटा कैसे एक्सपोर्ट करें"
+  ],
+  "Page not found": [
+    "Page introuvable",
+    "Página no encontrada",
+    "पेज नहीं मिला"
+  ],
+  "This link may be outdated. Try the homepage or open the risk calculator.": [
+    "Ce lien est peut-être obsolète. Consultez l’accueil ou ouvrez le calculateur de risque.",
+    "Puede que este enlace ya no funcione. Vuelve al inicio o abre la calculadora de riesgo.",
+    "यह लिंक पुराना हो सकता है। होम पेज पर जाएँ या जोखिम कैलकुलेटर खोलें।"
+  ],
+  "Back to home": [
+    "Retour à l’accueil",
+    "Volver al inicio",
+    "होम पेज पर जाएँ"
+  ],
+  "Set your risk and position size.": [
+    "Définissez le risque et la taille de position.",
+    "Define el riesgo y el tamaño de la posición.",
+    "जोखिम और पोज़िशन का आकार तय करें।"
+  ],
+  "Log the trade and how you felt.": [
+    "Notez le trade et vos émotions.",
+    "Registra la operación y tus emociones.",
+    "ट्रेड और अपनी भावनाएँ दर्ज करें।"
+  ],
+  "Check your verdict for patterns.": [
+    "Repérez les tendances dans vos verdicts.",
+    "Identifica patrones en tus evaluaciones.",
+    "अपने आकलनों में पैटर्न खोजें।"
+  ],
+  "Show import steps": [
+    "Étapes de l’importation",
+    "Pasos para importar",
+    "इम्पोर्ट के चरण देखें"
+  ],
+  "Analytics preferences": [
+    "Préférences de mesure",
+    "Preferencias de análisis",
+    "विश्लेषण सेटिंग"
+  ],
+  "Allow anonymous usage analytics?": [
+    "Autoriser la mesure anonyme de fréquentation ?",
+    "¿Permitir análisis de uso anónimos?",
+    "क्या अनाम उपयोग विश्लेषण की अनुमति है?"
+  ],
+  "Allow": [
+    "Autoriser",
+    "Permitir",
+    "अनुमति दें"
+  ],
+  "Decline": [
+    "Refuser",
+    "Rechazar",
+    "अस्वीकार करें"
+  ]
+}

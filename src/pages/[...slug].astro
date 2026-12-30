@@ -1,0 +1,46 @@
+---
+import { routes, type Language, type Page } from '../site'
+import Layout from '../layouts/Layout.astro'
+import Header from '../components/Header.astro'
+import Footer from '../components/Footer.astro'
+import Download from '../components/Download.astro'
+import StoreDialog from '../components/StoreDialog.astro'
+import Hero from '../components/Hero.astro'
+import Home from '../components/Home.astro'
+import TradeVerdict from '../components/TradeVerdict.astro'
+import RiskCalculator from '../components/RiskCalculator.astro'
+import Mt4Import from '../components/Mt4Import.astro'
+import Resources from '../components/Resources.astro'
+import WeeklyReview from '../components/WeeklyReview.astro'
+import FirstEntry from '../components/FirstEntry.astro'
+import ExcelReports from '../components/ExcelReports.astro'
+export function getStaticPaths() {
+  return routes.map(({ lang, page, path }) => ({
+    params: { slug: path.slice(1, -1) || undefined },
+    props: { lang, page },
+  }))
+}
+interface Props {
+  lang: Language
+  page: Page
+}
+const { lang, page } = Astro.props
+const Content = {
+  '': Home,
+  'trade-verdict': TradeVerdict,
+  'risk-calculator': RiskCalculator,
+  'mt4-import': Mt4Import,
+  resources: Resources,
+  'resources/weekly-trade-review': WeeklyReview,
+  'resources/first-journal-entry': FirstEntry,
+  'resources/excel-reports': ExcelReports,
+}[page]
+---
+
+<Layout lang={lang} page={page}>
+  <Header home={!page} />
+  {!page && <Hero />}
+  <main id="main" tabindex="-1"><Content /><Download /></main>
+  <StoreDialog />
+  <Footer />
+</Layout>

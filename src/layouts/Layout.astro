@@ -1,0 +1,94 @@
+---
+import { languages, pages, pathFor, renderCopy, translate, type Language, type Page } from '../site'
+import '../styles/site.css'
+interface Props {
+  lang: Language
+  page: Page
+}
+const { lang, page } = Astro.props
+const { title, description } = pages[page][lang]
+const link = (l: Language) => new URL(pathFor(page, l), Astro.site).href
+const article = page.startsWith('resources/')
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': article ? 'Article' : 'WebPage',
+  name: title,
+  ...(article ? { headline: title.split(' | ')[0] } : {}),
+  url: link(lang),
+  inLanguage: lang,
+  description,
+  isPartOf: { '@type': 'WebSite', name: 'Zenlot', url: Astro.site },
+}
+const image = new URL('/brand/og-' + lang + '.png', Astro.site)
+const alt =
+  translate('Know your risk.', lang) + ' ' + translate('Improve your trading decisions.', lang)
+const markup = renderCopy(await Astro.slots.render('default'), lang)
+---
+
+<!doctype html>
+<html lang={lang} data-page={page}>
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title><meta name="description" content={description} />
+    {
+      import.meta.env.PUBLIC_INDEXABLE !== 'true' && (
+        <meta name="robots" content="noindex,nofollow" />
+      )
+    }
+    <link rel="canonical" href={link(lang)} />
+    {languages.map((l) => <link rel="alternate" hreflang={l} href={link(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={link('en')} />
+    <link rel="icon" href="/brand/favicon-32.png" /><link
+      rel="apple-touch-icon"
+      href="/brand/apple-touch-icon.png"
+    />
+    <meta property="og:title" content={title} /><meta
+      property="og:description"
+      content={description}
+    />
+    <meta property="og:type" content={article ? 'article' : 'website'} /><meta
+      property="og:url"
+      content={link(lang)}
+    />
+    <meta property="og:site_name" content="Zenlot" /><meta
+      property="og:image"
+      content={image}
+    /><meta property="og:image:alt" content={alt} />
+    <meta property="og:image:width" content="1200" /><meta
+      property="og:image:height"
+      content="630"
+    />
+    <meta name="twitter:card" content="summary_large_image" /><meta
+      name="twitter:image"
+      content={image}
+    /><meta name="twitter:image:alt" content={alt} />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')}
+    />
+    <script is:inline>
+      try {
+        if (location.pathname === '/') {
+          const requested = new URLSearchParams(location.search).get('lang')
+          if (['en', 'fr', 'es', 'hi'].includes(requested))
+            localStorage.setItem('zenlot:lang', requested)
+          const preferred = localStorage.getItem('zenlot:lang') || navigator.language.split('-')[0]
+          if (['es', 'fr', 'hi'].includes(preferred))
+            location.replace('/' + preferred + '/' + location.search + location.hash)
+        }
+        const theme = localStorage.getItem('zenlot:theme')
+        document.documentElement.dataset.look =
+          theme === 'dark' ||
+          (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+            ? 'dark'
+            : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body
+    ><div id="zwk"><div class="viewport"><div class="site" set:html={markup} /></div></div>
+    <script>
+      import '../client/site.js'
+    </script>
+  </body>
+</html>

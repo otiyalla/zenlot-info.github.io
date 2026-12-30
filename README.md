@@ -1,147 +1,43 @@
-# zenlot-site
+# Zenlot website
 
-Marketing landing page for **Zenlot** — the forex trading journal for building
-discipline. Plain static HTML + CSS, no build step, no framework, deployed to
-GitHub Pages. The page is an infographic-style walk through the app's routine:
-**Set your rules → Record your trade → Review and reflect**.
+The Astro site builds eight page types in English, French, Spanish and Hindi plus a localized 404. The original root HTML, assets, robots file and sitemap remain for comparison. Astro builds exclusively from src and public. Only dist is suitable for static hosting.
 
-Live: <https://info.zenlot.net/> ·
-FR: <https://info.zenlot.net/fr/> ·
-ES: <https://info.zenlot.net/es/>
+## Run locally
 
-## Structure
+Use Node 22.19 or later in the Node 22 series and npm. The latest Node 22 is used by CI.
 
-```
-index.html                 English page (also the language auto-router)
-fr/index.html              French page — terminology matched to zenlot/localization/french.ts
-es/index.html              Spanish page — terminology matched to zenlot/localization/spanish.ts
-assets/site.css            All styles: theme tokens, shell/paper surfaces, device frames, infographic
-assets/site.js             Theme toggle, screenshot resolution + fallback, nav, reveal, language memory
-assets/brand/              Logo, favicons, per-language social-share images (og-*.png), download QR
-assets/screenshots/        ← app captures go here: <lang>/<light|dark>/NN-name.png (see its README)
-assets/screenshots/legacy/ previous site's captures, unused
-sitemap.xml, robots.txt    absolute URLs on https://info.zenlot.net/
-.github/workflows/         Pages deploy on push to main
+```sh
+npm ci
+npm run verify
+npm run preview
 ```
 
-## Page sections
+Open http://127.0.0.1:4321/ for the local staging build. Use npm run dev for hot reload. The preview command reads dist and mounts the quote middleware. A basic static file server will omit those routes. For a second preview, set PORT to a free local port.
 
-Hero → Why Zenlot (rules/trade/review loop) → How it works (three-stage
-infographic on a light panel, with a suggested reflection and plain-language
-glossary) → What makes it worth trying (six benefit cards + gallery of four
-more screens) → Who it's for → Download (badges + QR) → FAQ → footer with
-Support / Privacy / Account deletion links and the scope statement.
+The standard build disables indexing and omits the Mixpanel SDK when a public token is absent. Local builds and tests require no API keys, temporary directories or adjacent repositories.
 
-Copy follows `ZENLOT_INFOGRAPHIC_BRIEF.md` and promotes only what ships in the
-current store release (1.5.0). Every device frame is captioned "Example data".
+## Market data
 
-## Light / dark theme
+For live prices, set MARKET_ENV_FILE in the preview or dev process to the path of a private environment file containing FMP_API_KEY and/or TWELVEDATA_API_KEY. Alternatively export those keys in the Node environment. Keep them outside public and never prefix provider keys with PUBLIC_. Only symbol or currency codes go to the quote service. When prices are unavailable the calculator offers manual entry and conversion.
 
-The page follows the visitor's system setting and offers a sun/moon toggle in
-the header. Choosing a theme stores it (`localStorage` `zenlot:theme`); picking
-the one that matches the system clears the stored choice so the page goes back
-to following the system. `?theme=light|dark` on any page forces (and stores) a
-theme — handy for testing. Header, hero, download panel and footer stay navy in
-both themes; the How-it-works panel stays light; everything else switches.
+The included Node adapter can run separately with npm run market. It binds to 127.0.0.1 on PORT (default 4322). Place it behind a TLS reverse proxy with per-client traffic limits, or implement the same public read-only interface in zenlot-server. Set SITE_ORIGIN to the allowed site origin. Set PUBLIC_QUOTES_URL at site build time to the externally reachable HTTPS base ending in /api/market. GitHub Pages serves only the static artifact.
 
-Colours are CSS custom properties at the top of `assets/site.css` — `:root`
-holds the light palette, `:root[data-theme="dark"]` the dark one (repeated
-under `prefers-color-scheme: dark` for visitors without JS).
+| GET path under /api/market | Response |
+| --- | --- |
+| /catalog | catalog array of six-letter instruments and source label |
+| /entry/EURUSD | rate, time in milliseconds, provider and path |
+| /convert/USDCAD | Same shape, one unit of the first currency in the second |
 
-## First-time setup
+The service coalesces simultaneous requests, caches positive and negative results for a minute, and rejects quotes older than five minutes. The default upstream budget is eight symbol lookups per minute per process. Align MARKET_REQUESTS_PER_MINUTE with the provider plan and use shared limits and caching before scaling out. A 503 means no usable price. Never substitute a sample for a live response.
 
-```bash
-cd ~/Projects/zenlot-site
-git init -b main
-git add -A
-git commit -m "Zenlot landing page"
-gh repo create zenlot-site --public --source=. --push
-```
+## Implementation
 
-Then in **Settings → Pages**, set **Source: GitHub Actions**. The workflow
-deploys on every push to `main`.
+- src/pages/[...slug].astro generates the routes. src/site.ts resolves localized links and content. Keep translations and metadata in src/content.
+- src/components contains the approved views, gallery, store links and shared footer with @zenlot_app. Public screenshots use content hashes. Sample spreadsheets contain fictional data.
+- src/engine contains the risk and evaluation TypeScript modules from zenlot-server revision 15cf4949c9f9e9062f16103c754c23e0a3abf94a. Keep the matching relative paths when syncing. The sample verdict and calculator UI are adapted from the approved prototype. Sync the examples, pip settings and tests when app logic changes.
+- src/client contains the browser interactions, typed analytics and quote client. Feature-specific modules load on demand. The session handoff expires after one minute and excludes form values from the URL.
+- See ANALYTICS.md for event definitions. Configure a separate test token for integration testing. Never use production analytics credentials in the staging workflow.
 
-Without the `gh` CLI: create the repo on github.com, then
+## Release boundaries
 
-```bash
-git remote add origin https://github.com/otonyeiyalla/zenlot-site.git
-git push -u origin main
-```
-
-## Local preview
-
-```bash
-python3 -m http.server 8080
-# → http://localhost:8080
-```
-
-Every asset reference is relative (`assets/…` from the root, `../assets/…` from
-`fr/` and `es/`) so the site works unchanged whether it's served from a domain
-root or a `/zenlot-site/` sub-path. Keep them relative — don't switch to
-absolute (`/assets/…`).
-
-## Editing
-
-**Store links** appear in four places per page (hero badges, final CTA badges,
-footer) across all three language pages. Search and replace:
-
-- iOS — `https://apps.apple.com/us/app/zenlot/id6759946394`
-- Android — `https://play.google.com/store/apps/details?id=com.zenlot.app`
-
-**Colours** were sampled from the app icon: teal `#2fbcc1` → blue `#1478a7`
-on the splash navy `#001c34` from `zenlot/app.json`.
-
-**Copy** in the FR and ES pages uses the same feature names as
-`zenlot/localization/french.ts` and `spanish.ts` (Règles de trading, Profil de
-risque, Verdict du trade, Analyses comportementales / Reglas de trading, Perfil
-de riesgo, Veredicto de la operación, Información conductual…). If you rename a
-feature in the app, mirror it here.
-
-**Legal links** go to `privacy.zenlot.net/support/`, `/privacy-policy/` and
-`/account-deletion/` (with `/fr` and `/es` suffixes on the localized pages).
-Terms of Service and Data Retention are referenced in the footer text but not
-linked, because no public page for them exists yet — add links when they do.
-
-**Screenshots** — see `assets/screenshots/README.md` for the eight filenames,
-which app screen each shows, and the light/dark + language fallback order.
-
-## Language routing
-
-The site has three pages: `/` (English, and the fallback), `/fr/`, `/es/`.
-
-- **Auto-detect.** An inline script in `index.html`'s `<head>` runs before paint.
-  On a first visit it reads the browser's language list (`navigator.languages`)
-  and, if the best match is `fr` or `es`, `location.replace()`s to that
-  subpage. Anything else stays on English. It uses `replace()` (no history
-  entry) and bails out on back/forward navigations, so it's never a
-  back-button trap.
-- **Manual choice wins.** Clicking **EN · FR · ES** in the header, menu or
-  footer stores that pick in `localStorage` (`zenlot:lang`, wired in
-  `assets/site.js` via `a[hreflang]`). From then on the auto-detect defers to
-  it — including sending the visitor to their chosen locale when they hit `/`.
-- **Force a language** with `?lang=en|fr|es` on the root URL — handy for
-  support links and testing. It also updates the stored choice.
-- **Subpages never redirect**, so a shared `/fr/` or `/es/` link always opens
-  in that language.
-
-`hreflang` + `x-default` tags (pointing `x-default` at English) are in every
-page's `<head>` so search engines index each locale directly rather than
-following the JS redirect.
-
-## Custom domain
-
-The site is served from **`info.zenlot.net`** (root `CNAME` file + DNS `CNAME`
-`info` → `otonyeiyalla.github.io`, *Enforce HTTPS* on in **Settings → Pages**).
-The `otonyeiyalla.github.io/zenlot-site/` path 404s once a custom domain is set.
-
-All absolute URLs (`canonical` / `hreflang` / `og:*` / `twitter:image` in the
-three HTML files, plus `sitemap.xml` and `robots.txt`) point at
-`https://info.zenlot.net/`. To move to another domain, update the `CNAME` file,
-the DNS record, and those same absolute URLs.
-
-## Before publishing
-
-- Drop in at least the P1 screenshots (`assets/screenshots/README.md`).
-- Open both store links on their phones; confirm regional availability.
-- Confirm "currently free" still applies.
-- Check the theme toggle, keyboard navigation and the EN · FR · ES switcher.
+Branch and pull request CI verifies and archives a non-indexable staging build. It does not publish it. The Pages workflow is restricted to main and publishes dist after verification. Before a future release, configure the repository variable PUBLIC_QUOTES_URL and validate real quotes, the app release, store destinations, consent and mobile accessibility. PUBLIC_MIXPANEL_TOKEN is optional. The release workflow sets PUBLIC_INDEXABLE=true. No deployment is required for a local preview.
