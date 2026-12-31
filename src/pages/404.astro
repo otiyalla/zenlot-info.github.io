@@ -1,5 +1,6 @@
 ---
 import { translate, languages } from '../site'
+const base = import.meta.env.BASE_URL
 const messages = languages.map((lang) =>
   [
     'Page not found',
@@ -16,10 +17,10 @@ const messages = languages.map((lang) =>
     ><meta charset="utf-8" /><meta
       name="viewport"
       content="width=device-width,initial-scale=1"
-    /><meta name="robots" content="noindex" /><link rel="icon" href="/brand/favicon-32.png" /><title
-    >
-      Page not found · Zenlot
-    </title>
+    /><meta name="robots" content="noindex" /><link
+      rel="icon"
+      href={base + 'brand/favicon-32.png'}
+    /><title>Page not found · Zenlot</title>
     <script is:inline>
       try {
         const mode = localStorage.getItem('zenlot:theme')
@@ -98,13 +99,15 @@ const messages = languages.map((lang) =>
     </style></head
   ><body
     ><main>
-      <a class="logo" href="/"
-        ><img alt="" width="38" height="38" src="/brand/apple-touch-icon.png" />Zenlot</a
+      <a class="logo" href={base}
+        ><img alt="" width="38" height="38" src={base + 'brand/apple-touch-icon.png'} />Zenlot</a
       ><b>404</b><h1>Page not found</h1><p>
         This link may be outdated. Try the homepage or open the risk calculator.
-      </p><nav><a href="/">Back to home</a><a href="/risk-calculator/">Risk calculator ↗</a></nav>
-    </main><script define:vars={{ messages, languages }}>
-      const lang = location.pathname.split('/')[1]
+      </p><nav>
+        <a href={base}>Back to home</a><a href={base + 'risk-calculator/'}>Risk calculator ↗</a>
+      </nav>
+    </main><script define:vars={{ messages, languages, base }}>
+      const lang = location.pathname.slice(base.length).split('/')[0]
       if (languages.includes(lang) && lang !== 'en') {
         document.documentElement.lang = lang
         const [title, text, back, calc] = messages[languages.indexOf(lang)]
@@ -112,10 +115,11 @@ const messages = languages.map((lang) =>
         document.querySelector('h1').textContent = title
         document.querySelector('p').textContent = text
         const [logo, home, risk] = document.links
-        logo.href = home.href = '/' + lang + '/'
+        logo.href = home.href = base + lang + '/'
         home.textContent = back
         risk.href = home.href + 'risk-calculator/'
         risk.textContent = calc + ' ↗'
       }
-    </script></body>
+    </script></body
+  >
 </html>

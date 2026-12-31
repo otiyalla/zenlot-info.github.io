@@ -76,6 +76,7 @@ let active = 2,
   chooseTrade,
   workbook,
   computeRiskCalculation
+const prefix = (document.documentElement.dataset.base || '/').slice(0, -1)
 const pics = [
   '/screens/369cbdc25366191eaf7f.png',
   '/screens/d4ebe096af8843fc38ac.jpeg',
@@ -240,12 +241,13 @@ function screen(i) {
   all('[data-shot]').forEach((el, j) => el.setAttribute('aria-expanded', i === j))
   const gallery = guideImages
   $('.appshot').src =
-    (i >= 3
+    prefix +
+    ((i >= 3
       ? gallery[i === 3 ? 'match' : 'excel'][lang][document.documentElement.dataset.look]
       : null) ||
-    localPics[lang]?.[document.documentElement.dataset.look]?.[i] ||
-    (document.documentElement.dataset.look === 'dark' && darkPics[i]) ||
-    pics[i]
+      localPics[lang]?.[document.documentElement.dataset.look]?.[i] ||
+      (document.documentElement.dataset.look === 'dark' && darkPics[i]) ||
+      pics[i])
   $('.appshot').alt = [
     'Zenlot post-trade reflection form',
     'Behavioural Insights and supporting trades',
@@ -433,7 +435,7 @@ function syncPictures() {
     const src = guideImages[img.dataset.shot][lang]?.[document.documentElement.dataset.look]
     const details = img.closest('details')
     if (details) details.hidden = !src
-    if (src && img.getAttribute('src') !== src) img.src = src
+    if (src && img.getAttribute('src') !== prefix + src) img.src = prefix + src
   }
 }
 for (const [i, btn] of all('.questionBox button').entries()) {
@@ -505,7 +507,7 @@ function planSummary(n) {
 }
 function refineLinks() {
   const download = $('.workbookDownload')
-  if (download) download.href = '/sample-' + lang + '.xlsx'
+  if (download) download.href = prefix + '/sample-' + lang + '.xlsx'
   const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
   if (mobile)
     for (const trigger of all('button[data-to="download"]')) {
@@ -534,7 +536,8 @@ function displayPicture(i) {
     zoomImage.src = home.src
     zoomImage.alt = home.alt
   } else {
-    zoomImage.src = guideImages[zoomKeys[imageIndex]][lang][document.documentElement.dataset.look]
+    zoomImage.src =
+      prefix + guideImages[zoomKeys[imageIndex]][lang][document.documentElement.dataset.look]
     zoomImage.alt = t(
       [
         'After the exit',

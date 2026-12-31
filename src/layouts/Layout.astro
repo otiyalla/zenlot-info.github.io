@@ -7,7 +7,9 @@ interface Props {
 }
 const { lang, page } = Astro.props
 const { title, description } = pages[page][lang]
-const link = (l: Language) => new URL(pathFor(page, l), Astro.site).href
+const base = import.meta.env.BASE_URL
+const prefix = base.slice(0, -1)
+const link = (l: Language) => new URL(prefix + pathFor(page, l), Astro.site).href
 const article = page.startsWith('resources/')
 const schema = {
   '@context': 'https://schema.org',
@@ -17,16 +19,19 @@ const schema = {
   url: link(lang),
   inLanguage: lang,
   description,
-  isPartOf: { '@type': 'WebSite', name: 'Zenlot', url: Astro.site },
+  isPartOf: { '@type': 'WebSite', name: 'Zenlot', url: new URL(base, Astro.site) },
 }
-const image = new URL('/brand/og-' + lang + '.png', Astro.site)
+const image = new URL(prefix + '/brand/og-' + lang + '.png', Astro.site)
 const alt =
   translate('Know your risk.', lang) + ' ' + translate('Improve your trading decisions.', lang)
-const markup = renderCopy(await Astro.slots.render('default'), lang)
+const markup = renderCopy(await Astro.slots.render('default'), lang).replace(
+  /\b(href|src)="\/(?!\/)/g,
+  '$1="' + base,
+)
 ---
 
 <!doctype html>
-<html lang={lang} data-page={page}>
+<html lang={lang} data-page={page} data-base={base}>
   <head>
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title><meta name="description" content={description} />
@@ -38,9 +43,9 @@ const markup = renderCopy(await Astro.slots.render('default'), lang)
     <link rel="canonical" href={link(lang)} />
     {languages.map((l) => <link rel="alternate" hreflang={l} href={link(l)} />)}
     <link rel="alternate" hreflang="x-default" href={link('en')} />
-    <link rel="icon" href="/brand/favicon-32.png" /><link
+    <link rel="icon" href={base + 'brand/favicon-32.png'} /><link
       rel="apple-touch-icon"
-      href="/brand/apple-touch-icon.png"
+      href={base + 'brand/apple-touch-icon.png'}
     />
     <meta property="og:title" content={title} /><meta
       property="og:description"
@@ -68,13 +73,14 @@ const markup = renderCopy(await Astro.slots.render('default'), lang)
     />
     <script is:inline>
       try {
-        if (location.pathname === '/') {
+        const base = document.documentElement.dataset.base
+        if (location.pathname === base) {
           const requested = new URLSearchParams(location.search).get('lang')
           if (['en', 'fr', 'es', 'hi'].includes(requested))
             localStorage.setItem('zenlot:lang', requested)
           const preferred = localStorage.getItem('zenlot:lang') || navigator.language.split('-')[0]
           if (['es', 'fr', 'hi'].includes(preferred))
-            location.replace('/' + preferred + '/' + location.search + location.hash)
+            location.replace(base + preferred + '/' + location.search + location.hash)
         }
         const theme = localStorage.getItem('zenlot:theme')
         document.documentElement.dataset.look =

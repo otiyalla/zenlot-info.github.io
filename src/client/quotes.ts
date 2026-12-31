@@ -1,5 +1,8 @@
 // The static site never receives provider credentials or sends form values.
-const endpoint = (import.meta.env.PUBLIC_QUOTES_URL || '/api/market')?.replace(/\/$/, '')
+const endpoint = (
+  import.meta.env.PUBLIC_QUOTES_URL ||
+  (document.documentElement.dataset.base === '/' ? '/api/market' : '')
+)?.replace(/\/$/, '')
 export async function api(path: string) {
   if (!endpoint || !/^(catalog|(entry|convert)\/[A-Z]{6})$/.test(path)) return null
   try {
