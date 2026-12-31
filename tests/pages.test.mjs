@@ -230,3 +230,26 @@ test('root language links redirect without carrying the lang parameter', () => {
   )
   assert.equal(target, '/fr/?p=1#faq')
 })
+test('the picker offers gold and silver only as the base', async () => {
+  const catalog = ['EURUSD', 'XAUUSD', 'XAGEUR', 'USDXAU', 'EURXAG']
+  const { w, $, check } = await open('/risk-calculator/', {}, async (url) =>
+    url.pathname === '/api/catalog'
+      ? { ok: true, json: async () => ({ catalog, source: 'T' }) }
+      : { ok: false },
+  )
+  await tick()
+  const input = $('[name=search]')
+  for (const [query, expected] of [
+    ['XAU', ['pair-XAUUSD']],
+    ['XAG', ['pair-XAGEUR']],
+    ['USDXAU', []],
+  ]) {
+    input.value = query
+    input.dispatchEvent(new w.Event('input', { bubbles: true }))
+    assert.deepEqual(
+      [...w.document.querySelectorAll('.pairs [role=option]')].map((el) => el.id),
+      expected,
+    )
+  }
+  check()
+})

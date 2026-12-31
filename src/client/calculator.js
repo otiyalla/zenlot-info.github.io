@@ -2,9 +2,9 @@ import { computeRiskCalculation, RiskCalculationError } from '../engine/risk/eng
 import { getInstrumentType } from '../engine/risk/engine/instruments'
 import catalogStart from '../content/catalog.json'
 import { api } from './quotes'
-import { pipFor, priceDigits, sampleRate } from './pricing'
+import { canSize, pipFor, priceDigits, sampleRate } from './pricing'
 export function mount({ $, all, root, t, decimal, locale, planSummary, getActive }) {
-  let catalog = catalogStart,
+  let catalog = catalogStart.filter(canSize),
     source = 'Zenlot'
   const field = (n) => $('.risk [name="' + n + '"]')
   const examples = {
@@ -689,7 +689,7 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       d.catalog.every((x) => typeof x === 'string' && /^[A-Z]{6}$/.test(x)) &&
       d.catalog.includes(sym())
     ) {
-      catalog = d.catalog
+      catalog = d.catalog.filter(canSize)
       source = d.source
       countSymbols()
       if (!menu.hidden) openList(search.value === field('pair').value ? '' : search.value)

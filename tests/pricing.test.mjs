@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pipFor, priceDigits, sampleRate } from '../src/client/pricing.js'
+import { canSize, pipFor, priceDigits, sampleRate } from '../src/client/pricing.js'
 test('common instruments keep the app pip', () => {
   for (const [symbol, price, pip] of [
     ['EURUSD', 1.085, 0.0001],
@@ -37,4 +37,9 @@ test('sample rates cross through USD', () => {
   assert.equal(sampleRate('JPY', 'USD'), 1 / 150)
   assert.equal(sampleRate('USD', 'JPY'), 150)
   assert.equal(sampleRate('KRW', 'USD'), 0)
+})
+test('pairs quoted in metal are not sizeable', () => {
+  for (const symbol of ['USDXAU', 'EURXAG', 'JPYXAU']) assert.equal(canSize(symbol), false, symbol)
+  for (const symbol of ['XAUUSD', 'XAGEUR', 'EURUSD', 'USDXAF', 'USDXPF'])
+    assert.equal(canSize(symbol), true, symbol)
 })

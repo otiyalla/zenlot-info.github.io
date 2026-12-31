@@ -30,3 +30,6 @@ const sampleUSD = {
   INR: 1 / 85,
 }
 export const sampleRate = (from, to) => sampleUSD[from] / sampleUSD[to] || 0
+// Contract sizes are in ounces of the base metal, so a pair quoted in metal (USD/XAU) cannot
+// be sized with them.
+export const canSize = (symbol) => !/X(AU|AG|CU|PD|PT)$/.test(symbol)
