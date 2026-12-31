@@ -1,7 +1,8 @@
 import { computeRiskCalculation, RiskCalculationError } from '../engine/risk/engine/calculations'
-import { getInstrumentType, getPipSize } from '../engine/risk/engine/instruments'
+import { getInstrumentType } from '../engine/risk/engine/instruments'
 import catalogStart from '../content/catalog.json'
 import { api } from './quotes'
+import { pipFor, priceDigits, sampleRate } from './pricing'
 export function mount({ $, all, root, t, decimal, locale, planSummary, getActive }) {
   let catalog = catalogStart,
     source = 'Zenlot'
@@ -11,12 +12,12 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
     'GBP/USD': [1.265, 1.262, 1.2674],
     'AUD/USD': [0.658, 0.656, 0.662],
     'NZD/USD': [0.612, 0.609, 0.618],
-    'USD/JPY': [150, 149.5, 151, 150],
-    'GBP/JPY': [190, 189.6, 190.6, 150],
-    'EUR/JPY': [162, 161.6, 162.8, 150],
-    'EUR/GBP': [0.857, 0.855, 0.861, 1.26],
-    'USD/CAD': [1.36, 1.357, 1.366, 1.36],
-    'USD/CHF': [0.88, 0.8775, 0.885, 0.88],
+    'USD/JPY': [150, 149.5, 151],
+    'GBP/JPY': [190, 189.6, 190.6],
+    'EUR/JPY': [162, 161.6, 162.8],
+    'EUR/GBP': [0.857, 0.855, 0.861],
+    'USD/CAD': [1.36, 1.357, 1.366],
+    'USD/CHF': [0.88, 0.8775, 0.885],
   }
   const fmt = (s) => s.slice(0, 3) + '/' + s.slice(3)
   const sym = () => field('pair').value.replace('/', '')
@@ -202,69 +203,21 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
   countSymbols()
   const DEFAULT_TP_PIPS = [20, 40, 60]
   const DEFAULT_SL_PIPS = [15, 30]
-  const getDecimalPlaces = (pips) => (1 / pips).toString().length
-  function getSuggestedStopLoss(execution, entry, pipValue, SL_RULES) {
-    return SL_RULES.map((rule) => {
-      const decimalPlaces = getDecimalPlaces(pipValue)
-      const pips = rule.pips
-      if (entry <= 0)
-        return {
-          value: '0',
-          pips: 0,
-        }
-      const value =
-        execution === 'buy'
-          ? (entry - pips * pipValue).toFixed(decimalPlaces)
-          : (entry + pips * pipValue).toFixed(decimalPlaces)
-      return {
-        value,
-        pips,
-      }
-    })
-  }
-  function getSuggestedTakeProfit(execution, entry, pipValue, TP_RULES) {
-    return TP_RULES.map((rule) => {
-      const decimalPlaces = getDecimalPlaces(pipValue)
-      const pips = rule.pips
-      const value =
-        execution === 'buy'
-          ? (entry + pips * pipValue).toFixed(decimalPlaces)
-          : (entry - pips * pipValue).toFixed(decimalPlaces)
-      return {
-        value,
-        pips,
-      }
-    })
-  }
-  function getPipValue(entryPrice) {
-    const words = entryPrice.toString().split('.')
-    const pips = words[1]
-    const length = pips.length < 2 ? 0 : pips.length - 2
-    const zeros = new Array(length).fill(0).join('')
-    return `0.${zeros}1`
-  }
   const preset = { stop: DEFAULT_SL_PIPS, target: DEFAULT_TP_PIPS }
   const selectedPips = {}
-  function quoteDigits() {
-    return sym().includes('JPY') || sym().includes('XAG') ? 3 : sym().includes('XAU') ? 2 : 5
-  }
   function updateLevels(reset = false) {
     const entry = Number(field('entry').value),
-      side = field('side').value.toLowerCase()
-    // Keep trailing zeroes when inferring the app's pip unit from quote precision.
-    const pip = Number(getPipValue((1).toFixed(quoteDigits())))
+      side = field('side').value === 'Buy' ? 1 : -1
+    const pip = pipFor(sym(), entry),
+      digits = priceDigits(sym(), entry)
     for (const key of ['stop', 'target']) {
       if (reset) selectedPips[key] = preset[key][0]
       const distance = selectedPips[key],
         el = field(key)
       if (distance !== null) {
-        const suggest = key === 'stop' ? getSuggestedStopLoss : getSuggestedTakeProfit
-        const price = entry > 0 ? suggest(side, entry, pip, [{ pips: distance }])[0].value : ''
-        el.value =
-          Number(price) > 0 &&
-          (Number(price) - entry) * (side === 'buy' ? 1 : -1) * (key === 'stop' ? -1 : 1) > 0
-            ? price
-            : ''
+        const direction = side * (key === 'stop' ? -1 : 1)
+        const price = entry > 0 ? (entry + direction * distance * pip).toFixed(digits) : ''
+        el.value = Number(price) > 0 && (Number(price) - entry) * direction > 0 ? price : ''
         el.placeholder = entry > 0 ? 'Enter price' : 'Waiting for entry'
       }
       const status = $('.mode-' + key)
@@ -341,6 +294,24 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       calculate()
     }
   }
+  // Sample plans keep working when quotes are down. Live prices never use this rate.
+  const fallbackRate = () => (priceMode === 'sample' ? sampleRate(sym().slice(3), acct()) : 0)
+  const equation = (rate) =>
+    '1 ' + sym().slice(3) + ' = ' + Number(rate.toPrecision(9)) + ' ' + acct() + ' · '
+  function showRate(latest = true) {
+    $('.fxinfo').textContent = quote
+      ? equation(quote.rate) + stamp(quote) + (latest ? '' : ' · Last valid quote')
+      : fallbackRate()
+        ? equation(fallbackRate()) + 'Sample rate'
+        : loading
+          ? 'Checking the latest rate…'
+          : 'No fresh quote. Refresh or enter a rate manually.'
+  }
+  function leaveSample(wasSample) {
+    if (!wasSample || manual || quote || sym().slice(3) === acct()) return
+    refresh()
+    showRate()
+  }
   async function refresh() {
     if (!sym() || sym().slice(3) === acct() || loading || manual) return
     const id = ++fxVersion
@@ -348,7 +319,7 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
     $('.refresh').disabled = true
     if (!nowOK(quote)) {
       quote = null
-      $('.fxinfo').textContent = 'Checking the latest rate…'
+      showRate()
       calculate()
     }
     const d = await api('convert/' + route())
@@ -357,17 +328,7 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
     $('.refresh').disabled = false
     if (nowOK(d)) quote = d
     if (!nowOK(quote)) quote = null
-    $('.fxinfo').textContent = quote
-      ? '1 ' +
-        sym().slice(3) +
-        ' = ' +
-        Number(quote.rate.toPrecision(9)) +
-        ' ' +
-        acct() +
-        ' · ' +
-        stamp(quote) +
-        (nowOK(d) ? '' : ' · Last valid quote')
-      : 'No fresh quote. Refresh or enter a rate manually.'
+    showRate(nowOK(d))
     calculate()
   }
   $('.refresh').onclick = refresh
@@ -385,7 +346,11 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       calculate()
     } else refresh()
   }
-  $('.fetchentry').onclick = () => requestEntry()
+  $('.fetchentry').onclick = () => {
+    const wasSample = priceMode === 'sample'
+    requestEntry()
+    leaveSample(wasSample)
+  }
   async function requestEntry() {
     if (!sym()) return
     const id = ++entryVersion
@@ -399,9 +364,12 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       calculate()
       return
     }
-    const digits = quoteDigits()
     entrySnapshot = d
-    field('entry').value = Number(d.rate.toFixed(digits)) || Number(d.rate.toPrecision(8))
+    // Number() would print very small prices in exponent form.
+    field('entry').value = d.rate
+      .toFixed(priceDigits(sym(), d.rate))
+      .replace(/(\.\d*?)0+$/, '$1')
+      .replace(/\.$/, '')
     updateLevels()
     hint(stamp(d))
     calculate()
@@ -424,7 +392,7 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       entryPrice = val('entry'),
       stopPrice = val('stop'),
       target = val('target'),
-      rate = q === acct() ? 1 : manual ? val('rate') : nowOK(quote) ? quote.rate : 0,
+      rate = q === acct() ? 1 : manual ? val('rate') : nowOK(quote) ? quote.rate : fallbackRate(),
       hasTarget = field('target').value !== ''
     const out = $('.output'),
       fail = (msg) => {
@@ -468,7 +436,6 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
           : 'Set the target below entry or leave it blank.',
       )
     const symbol = pair.replace('/', ''),
-      pipSize = getPipSize(symbol),
       exchangeRate = rate
     if (!Number.isFinite(exchangeRate * 100000)) return fail('Check the conversion rate.')
 
@@ -501,7 +468,8 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       [
         'Stop distance',
         getInstrumentType(symbol) === 'forex'
-          ? Number(r.stopDistancePips.toPrecision(7)) + ' pips'
+          ? Number((Math.abs(entryPrice - stopPrice) / pipFor(symbol, entryPrice)).toPrecision(7)) +
+            ' pips'
           : Number(Math.abs(entryPrice - stopPrice).toPrecision(8)) + ' ' + q,
       ],
       ['Reward to risk', rr === null ? '—' : decimal(rr) + ' : 1'],
@@ -536,8 +504,10 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
       entryVersion++
       $('.fetchentry').disabled = false
       entrySnapshot = null
+      const wasSample = priceMode === 'sample'
       hint('Manual entry. Refresh to replace it.')
       updateLevels()
+      leaveSample(wasSample)
     }
     if (['stop', 'target'].includes(e.target.name)) {
       selectedPips[e.target.name] = null
@@ -728,7 +698,8 @@ export function mount({ $, all, root, t, decimal, locale, planSummary, getActive
   function expire() {
     if (quote && !nowOK(quote)) {
       quote = null
-      $('.fxinfo').textContent = 'Conversion expired.'
+      if (fallbackRate()) showRate()
+      else $('.fxinfo').textContent = 'Conversion expired.'
       calculate()
       if (!document.hidden) refresh()
     }

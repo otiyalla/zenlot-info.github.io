@@ -595,7 +595,10 @@ $('.langChoice').onchange = (e) => {
     localStorage.setItem('zenlot:lang', selected)
   } catch {}
   const dest = new URL(document.querySelector('link[hreflang="' + selected + '"]').href)
-  location.assign(dest.pathname + location.search + location.hash)
+  // A leftover ?lang= would override the choice on the root page.
+  const query = new URLSearchParams(location.search)
+  query.delete('lang')
+  location.assign(dest.pathname + (String(query) && '?' + query) + location.hash)
 }
 const current = document.documentElement.dataset.page
 if (current)

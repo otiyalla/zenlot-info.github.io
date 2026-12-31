@@ -53,3 +53,34 @@ test('provider backoff spans symbols and keeps the other provider available', as
   assert.deepEqual(await p.fmp('forex-list'), [])
   assert.equal(requests, 2)
 })
+test('a failed or over-budget refresh keeps a price that is still fresh', async (t) => {
+  t.mock.timers.enable({ apis: ['Date'], now: 1_800_000_000_000 })
+  let up = true
+  const twelve = async () => (up ? tick(1.1) : { status: 429 })
+  const failing = market({ twelve, fmp: async () => null })
+  const limited = market({ twelve: async () => tick(1.1), fmp: async () => null }, 1)
+  await failing('entry/EURUSD')
+  await limited('entry/EURUSD')
+  up = false
+  t.mock.timers.tick(61000)
+  assert.equal((await failing('entry/EURUSD')).rate, 1.1)
+  await limited('entry/GBPUSD')
+  assert.equal((await limited('entry/EURUSD')).rate, 1.1)
+  t.mock.timers.tick(250000)
+  assert.equal(await failing('entry/EURUSD'), null)
+})
+test('only the configured site may read quotes from another domain', async () => {
+  const { middleware } = await import('../api/market.mjs')
+  const site = 'https://info.zenlot.net'
+  async function status(handle, origin) {
+    let code
+    const res = { setHeader() {}, writeHead: (c) => (code = c), end() {} }
+    const headers = { 'sec-fetch-site': 'cross-site', origin }
+    await handle({ url: '/api/market/catalog', method: 'GET', headers }, res)
+    return code
+  }
+  assert.equal(await status(middleware({}, site), site), 200)
+  assert.equal(await status(middleware({}, site), 'https://example.com'), 403)
+  assert.equal(await status(middleware({}, site), undefined), 403)
+  assert.equal(await status(middleware({}), undefined), 403)
+})

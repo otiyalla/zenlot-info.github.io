@@ -1,8 +1,8 @@
 // Optional standalone quote process behind a reverse proxy. No static site files.
 import { createServer } from 'node:http'
 import { middleware } from './market.mjs'
-const handle = middleware()
 const origin = process.env.SITE_ORIGIN || 'https://info.zenlot.net'
+const handle = middleware(process.env, origin)
 createServer((req, res) => {
   if (req.headers.origin && req.headers.origin !== origin) {
     res.writeHead(403).end()

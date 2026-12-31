@@ -153,3 +153,80 @@ test('live input selects a fresh price and keeps manual entry on failure', async
   assert.deepEqual(requests, ['/api/catalog', '/api/entry/GBPUSD', '/api/entry/AUDUSD'])
   check()
 })
+test('no page leaves the same English copy in every translation', async () => {
+  const names =
+    /^(Zenlot|App Store|Google Play|MetaTrader 4|MT4 · HTML|Statement\.htm|(Instagram )?@zenlot_app|(USD|EUR|GBP|JPY|CAD|AUD|CHF|CNY|INR)( [\d.,]+)?|[A-Z]{3}\/[A-Z]{3}( · [A-Z]{3}\/[A-Z]{3})?|zenlot-report-\S+)$/
+  async function copy(path) {
+    const { w, check } = await open(path)
+    const found = new Set()
+    const walk = w.document.createTreeWalker(w.document.getElementById('zwk'), 4)
+    while (walk.nextNode())
+      if (!walk.currentNode.parentElement.closest('.langChoice'))
+        found.add(walk.currentNode.data.trim().replace(/\s+/g, ' '))
+    for (const attr of ['aria-label', 'placeholder', 'alt'])
+      for (const el of w.document.querySelectorAll('[' + attr + ']'))
+        found.add(el.getAttribute(attr))
+    check()
+    return found
+  }
+  for (const path of paths.filter((p) => !/^\/(fr|es|hi)\//.test(p))) {
+    const translated = await Promise.all(['/fr', '/es', '/hi'].map((l) => copy(l + path)))
+    const missed = [...(await copy(path))].filter(
+      (s) => /[A-Za-z]{3}/.test(s) && !names.test(s) && translated.every((set) => set.has(s)),
+    )
+    assert.deepEqual(missed, [], path)
+  }
+})
+test('every sample trade is sized with a labelled rate when quotes are down', async () => {
+  const { w, $, check } = await open('/')
+  for (let i = 0; i < 5; i++) {
+    $('[data-day="' + i + '"]').click()
+    $('.verdictActions [data-load]').click()
+    await tick()
+    assert.match($('.output strong').textContent, /^\d+\.\d\d lots$/)
+    if (!$('[name=pair]').value.endsWith('USD'))
+      assert.match($('.fxinfo').textContent, /Sample rate$/)
+  }
+  $('[name=entry]').value = '191'
+  $('[name=entry]').dispatchEvent(new w.Event('input', { bubbles: true }))
+  await tick()
+  assert.equal($('.output strong').textContent, 'A fresh conversion rate is required.')
+  assert.doesNotMatch($('.fxinfo').textContent, /Sample/)
+  check()
+})
+test('quotes are accepted when the device clock is wrong', async () => {
+  for (const drift of [-360000, 360000]) {
+    const now = Date.now() + drift
+    const { w, $, check } = await open('/risk-calculator/', {}, async (url) =>
+      url.pathname === '/api/entry/JPYUSD'
+        ? {
+            ok: true,
+            json: async () => ({ rate: 0.00642, time: now - 20000, now, provider: 'T', path: '' }),
+          }
+        : { ok: false },
+    )
+    const input = $('[name=search]')
+    input.value = 'JPYUSD'
+    input.dispatchEvent(new w.Event('input', { bubbles: true }))
+    $('#pair-JPYUSD').click()
+    await tick()
+    assert.equal($('.priceState').dataset.mode, 'live')
+    assert.equal($('[name=entry]').value, '0.00642')
+    assert.match($('.output strong').textContent, /lots$/)
+    check()
+  }
+})
+test('root language links redirect without carrying the lang parameter', () => {
+  const html = fs.readFileSync('dist/index.html', 'utf8')
+  const script = html.match(/<script>(\s*try \{\s*const base[\s\S]*?)<\/script>/)[1]
+  let target
+  const store = new Map()
+  new Function('document', 'location', 'localStorage', 'navigator', 'matchMedia', script)(
+    { documentElement: { dataset: { base: '/' } } },
+    { pathname: '/', search: '?lang=fr&p=1', hash: '#faq', replace: (url) => (target = url) },
+    { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v) },
+    { language: 'en' },
+    () => ({ matches: false }),
+  )
+  assert.equal(target, '/fr/?p=1#faq')
+})

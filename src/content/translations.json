@@ -1973,5 +1973,75 @@
     "Refuser",
     "Rechazar",
     "अस्वीकार करें"
+  ],
+  "Every trade opened or closed in the range, with levels, P/L and notes.": [
+    "Chaque trade ouvert ou clôturé sur la période, avec niveaux, P/L et notes.",
+    "Cada operación abierta o cerrada en el período, con niveles, P/L y notas.",
+    "रेंज में खुला या बंद हुआ हर ट्रेड, लेवल, P/L और नोट के साथ।"
+  ],
+  "Journal entries written in the range.": [
+    "Les entrées de journal écrites sur la période.",
+    "Las entradas del diario escritas en el período.",
+    "रेंज में लिखी गई जर्नल एंट्री।"
+  ],
+  "Daily results: closed trades, wins, losses and net P/L.": [
+    "Résultats quotidiens : trades clôturés, gagnants, perdants et P/L net.",
+    "Resultados diarios: operaciones cerradas, ganadoras, perdedoras y P/L neto.",
+    "रोज़ के नतीजे: बंद ट्रेड, जीत, हार और नेट P/L।"
+  ],
+  "Win rate, profit factor and averages, overall and by symbol.": [
+    "Taux de réussite, facteur de profit et moyennes, au total et par symbole.",
+    "Tasa de acierto, factor de beneficio y promedios, en total y por símbolo.",
+    "जीत की दर, प्रॉफ़िट फ़ैक्टर और औसत, कुल और सिंबल के हिसाब से।"
+  ],
+  "Date range": [
+    "Période",
+    "Período",
+    "तारीख की रेंज"
+  ],
+  "30 days": [
+    "30 jours",
+    "30 días",
+    "30 दिन"
+  ],
+  "90 days": [
+    "90 jours",
+    "90 días",
+    "90 दिन"
+  ],
+  "This year": [
+    "Cette année",
+    "Este año",
+    "इस साल"
+  ],
+  "Last year": [
+    "L’an dernier",
+    "Año pasado",
+    "पिछले साल"
+  ],
+  "Custom": [
+    "Personnalisée",
+    "Personalizado",
+    "कस्टम"
+  ],
+  "Sample rate": [
+    "Taux fictif",
+    "Tasa de ejemplo",
+    "उदाहरण दर"
+  ],
+  "Upload your MT4 report": [
+    "Importez votre rapport MT4",
+    "Sube tu informe de MT4",
+    "अपनी MT4 रिपोर्ट अपलोड करें"
+  ],
+  "Choose the report you saved from MetaTrader 4. It's an .htm or .html file, up to 10 MB.": [
+    "Choisissez le rapport enregistré depuis MetaTrader 4. C’est un fichier .htm ou .html de 10 Mo maximum.",
+    "Elige el informe que guardaste desde MetaTrader 4. Es un archivo .htm o .html de hasta 10 MB.",
+    "MetaTrader 4 से सेव की गई रिपोर्ट चुनें। यह .htm या .html फ़ाइल होती है, अधिकतम 10 MB।"
+  ],
+  "In MetaTrader 4: Account History, right-click, All History, then right-click again and Save as Report.": [
+    "Dans MetaTrader 4 : ouvrez l’historique du compte, faites un clic droit et choisissez tout l’historique, puis faites un nouveau clic droit et enregistrez le rapport.",
+    "En MetaTrader 4: abre el historial de la cuenta, haz clic derecho y elige todo el historial; luego vuelve a hacer clic derecho y selecciona Guardar como informe.",
+    "MetaTrader 4 में Account History खोलें, राइट-क्लिक करके All History चुनें, फिर दोबारा राइट-क्लिक करके Save as Report चुनें।"
   ]
 }

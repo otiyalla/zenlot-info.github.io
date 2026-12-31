@@ -75,12 +75,16 @@ const markup = renderCopy(await Astro.slots.render('default'), lang).replace(
       try {
         const base = document.documentElement.dataset.base
         if (location.pathname === base) {
-          const requested = new URLSearchParams(location.search).get('lang')
+          const query = new URLSearchParams(location.search)
+          const requested = query.get('lang')
+          query.delete('lang')
           if (['en', 'fr', 'es', 'hi'].includes(requested))
             localStorage.setItem('zenlot:lang', requested)
           const preferred = localStorage.getItem('zenlot:lang') || navigator.language.split('-')[0]
           if (['es', 'fr', 'hi'].includes(preferred))
-            location.replace(base + preferred + '/' + location.search + location.hash)
+            location.replace(
+              base + preferred + '/' + (String(query) && '?' + query) + location.hash,
+            )
         }
         const theme = localStorage.getItem('zenlot:theme')
         document.documentElement.dataset.look =

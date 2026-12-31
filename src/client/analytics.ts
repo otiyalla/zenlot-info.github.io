@@ -98,11 +98,21 @@ export function trackSite(t: (key: string) => string) {
     if (dialog.open) dialog.close()
     dialog.showModal()
   }
-  let enabled = false
+  let enabled = false,
+    resetIdentity = () => {}
+  // Declining also removes the anonymous identifier and any queued events.
+  function forget() {
+    try {
+      resetIdentity()
+      for (const name of Object.keys(localStorage))
+        if (/^_{0,2}mp/.test(name) && name.includes(token)) localStorage.removeItem(name)
+    } catch {}
+  }
   window.addEventListener('storage', (e) => {
     if (e.key === key || e.key === null) {
       permission = e.newValue
       if (permission === 'allow') void start()
+      else forget()
     }
   })
   async function start() {
@@ -152,6 +162,7 @@ export function trackSite(t: (key: string) => string) {
         ],
         ip: false,
       })
+      resetIdentity = () => mp.reset()
       bindEvents((event, props) => {
         if (permission === 'allow')
           mp.track(event, {
@@ -175,9 +186,11 @@ export function trackSite(t: (key: string) => string) {
       } catch {}
       dialog.close()
       if (permission === 'allow') void start()
+      else forget()
     }
     dialog.append(action)
   }
+  if (permission !== 'allow') forget()
   if (!permission) dialog.show()
   else if (permission === 'allow') void start()
 }

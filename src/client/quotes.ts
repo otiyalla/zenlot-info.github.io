@@ -17,6 +17,8 @@ export async function api(path: string) {
     const result = await response.json()
     if (path === 'catalog') return result
     if (!Number.isFinite(result?.rate) || !Number.isFinite(result?.time)) return null
+    // Device clocks drift. Restate the quote time on this device's clock using the server's.
+    if (Number.isFinite(result.now)) result.time += Date.now() - result.now
     return result
   } catch {
     return null

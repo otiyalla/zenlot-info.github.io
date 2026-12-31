@@ -67,11 +67,13 @@ export function market({ fmp, twelve }, limit = 8) {
   const recent = (t) => Number.isFinite(t) && Date.now() - t < 300000 && t <= Date.now() + 15000
   async function direct(s) {
     const cached = cache.get(s)
-    if (cached && Date.now() - cached.fetched < 60000) return recent(cached.time) ? cached : null
+    // A failed refresh must not discard a price that is still under five minutes old.
+    const usable = () => (cached && recent(cached.time) ? cached : null)
+    if (cached && Date.now() - cached.fetched < 60000) return usable()
     if (pending.has(s)) return pending.get(s)
     const task = (async () => {
       while (calls.length && Date.now() - calls[0] >= 60000) calls.shift()
-      if (calls.length >= limit) return null
+      if (calls.length >= limit) return usable()
       calls.push(Date.now())
       const raw = await twelve(s)
       let rate = Number(raw?.rate),
@@ -86,8 +88,8 @@ export function market({ fmp, twelve }, limit = 8) {
       }
       const row = { rate, time, provider, fetched: Date.now(), path: s }
       if (!recent(time) || !(rate > 0 && Number.isFinite(rate))) {
-        cache.set(s, { fetched: Date.now() })
-        return null
+        cache.set(s, { ...usable(), fetched: Date.now() })
+        return usable()
       }
       cache.set(s, row)
       cache.set(s.slice(3) + s.slice(0, 3), { ...row, rate: 1 / rate, path: '1 / ' + s })
@@ -143,7 +145,8 @@ export function market({ fmp, twelve }, limit = 8) {
 }
 
 // Only the Node process reads credentials. No provider configuration enters dist.
-export function middleware(env = process.env) {
+// allowedOrigin lets the standalone server accept the public site from another domain.
+export function middleware(env = process.env, allowedOrigin = '') {
   const keys = env.MARKET_ENV_FILE ? parseEnv(readFileSync(env.MARKET_ENV_FILE, 'utf8')) : env
   const lookup = market(createProvider(keys), Number(env.MARKET_REQUESTS_PER_MINUTE) || 8)
   return async (req, res, next) => {
@@ -151,14 +154,18 @@ export function middleware(env = process.env) {
     res.setHeader('Content-Type', 'application/json')
     res.setHeader('Cache-Control', 'no-store')
     res.setHeader('X-Content-Type-Options', 'nosniff')
-    if (req.method !== 'GET' || req.headers['sec-fetch-site'] === 'cross-site') {
+    const crossSite =
+      req.headers['sec-fetch-site'] === 'cross-site' &&
+      !(allowedOrigin && req.headers.origin === allowedOrigin)
+    if (req.method !== 'GET' || crossSite) {
       res.writeHead(403)
       return res.end('{}')
     }
     try {
       const answer = await lookup(req.url.slice('/api/market/'.length))
       res.writeHead(answer ? 200 : 503)
-      res.end(JSON.stringify(answer || {}))
+      // The browser compares quote times with this clock instead of its own.
+      res.end(JSON.stringify(answer ? { ...answer, now: Date.now() } : {}))
     } catch {
       res.writeHead(503)
       res.end('{}')
