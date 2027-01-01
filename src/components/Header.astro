@@ -1,0 +1,197 @@
+---
+import Preferences from './Preferences.astro'
+interface Props {
+  home: boolean
+}
+const { home } = Astro.props
+---
+
+{
+  home ? (
+    <>
+      <>
+        <a class="skipMain" href="#intro">
+          Skip to content
+        </a>
+        <div class="mast topbar">
+          <header class="bound flex">
+            <button class="word" data-to="home">
+              <img src="/screens/5731684abdffc1ab3f5b.png" alt="" />
+              Zenlot
+            </button>
+            <nav id="site-navigation">
+              <>
+                <div class="navGroup">
+                  <>
+                    <button class="groupBtn" aria-expanded="false">
+                      Product
+                    </button>
+                    <div class="groupItems" hidden>
+                      <>
+                        <button data-to="sample">Sample week</button>
+                        <a href="/trade-verdict/" data-page="trade-verdict" data-to="verdict">
+                          Trade verdict
+                        </a>
+                        <button data-to="features">Features</button>
+                        <a href="/resources/excel-reports/" data-page="resources/excel-reports">
+                          Export reports to Excel
+                        </a>
+                      </>
+                    </div>
+                  </>
+                </div>
+                <a href="/risk-calculator/" data-page="risk-calculator" data-to="risk">
+                  Risk calculator
+                </a>
+                <a href="/mt4-import/" data-page="mt4-import" data-to="import">
+                  MT4 import
+                </a>
+                <div class="navGroup">
+                  <>
+                    <button class="groupBtn" aria-expanded="false">
+                      Resources
+                    </button>
+                    <div class="groupItems" hidden>
+                      <>
+                        <a href="/resources/" data-page="resources">
+                          Trading journal guides
+                        </a>
+                        <a
+                          href="/resources/first-journal-entry/"
+                          data-page="resources/first-journal-entry"
+                        >
+                          Write your first journal entry
+                        </a>
+                        <a
+                          href="/resources/weekly-trade-review/"
+                          data-page="resources/weekly-trade-review"
+                        >
+                          Review a week of trades
+                        </a>
+                        <button data-to="faq">FAQ</button>
+                      </>
+                    </div>
+                  </>
+                </div>
+                <Preferences />
+              </>
+            </nav>
+            <div class="flex">
+              <>
+                <button class="action" data-to="download">
+                  Download free
+                </button>
+                <button
+                  class="menu"
+                  aria-controls="site-navigation"
+                  aria-expanded="false"
+                  aria-label="Menu"
+                >
+                  <svg width="22" height="18" viewBox="0 0 22 18">
+                    <path d="M1 4H21 M1 13H21" stroke="currentColor" stroke-width="2" />
+                  </svg>
+                </button>
+              </>
+            </div>
+          </header>
+        </div>
+      </>
+    </>
+  ) : (
+    <>
+      <>
+        <a class="skipMain" href="#main">
+          Skip to content
+        </a>
+        <div class="mast topbar">
+          <header class="bound flex">
+            <a class="word" href="/">
+              <img src="/screens/5731684abdffc1ab3f5b.png" alt="" />
+              Zenlot
+            </a>
+            <nav id="site-navigation">
+              <>
+                <div class="navGroup">
+                  <>
+                    <button class="groupBtn" aria-expanded="false">
+                      Product
+                    </button>
+                    <div class="groupItems" hidden>
+                      <>
+                        <a data-home href="/#sample">
+                          Sample week
+                        </a>
+                        <a href="/trade-verdict/" data-page="trade-verdict">
+                          Trade verdict
+                        </a>
+                        <a data-home href="/#features">
+                          Features
+                        </a>
+                        <a href="/resources/excel-reports/" data-page="resources/excel-reports">
+                          Export reports to Excel
+                        </a>
+                      </>
+                    </div>
+                  </>
+                </div>
+                <a href="/risk-calculator/" data-page="risk-calculator">
+                  Risk calculator
+                </a>
+                <a href="/mt4-import/" data-page="mt4-import">
+                  MT4 import
+                </a>
+                <div class="navGroup">
+                  <>
+                    <button class="groupBtn" aria-expanded="false">
+                      Resources
+                    </button>
+                    <div class="groupItems" hidden>
+                      <>
+                        <a href="/resources/" data-page="resources">
+                          Trading journal guides
+                        </a>
+                        <a
+                          href="/resources/first-journal-entry/"
+                          data-page="resources/first-journal-entry"
+                        >
+                          Write your first journal entry
+                        </a>
+                        <a
+                          href="/resources/weekly-trade-review/"
+                          data-page="resources/weekly-trade-review"
+                        >
+                          Review a week of trades
+                        </a>
+                        <a data-home href="/#faq">
+                          FAQ
+                        </a>
+                      </>
+                    </div>
+                  </>
+                </div>
+                <Preferences />
+              </>
+            </nav>
+            <div class="flex">
+              <>
+                <button class="action" data-to="download">
+                  Download free
+                </button>
+                <button
+                  class="menu"
+                  aria-controls="site-navigation"
+                  aria-expanded="false"
+                  aria-label="Menu"
+                >
+                  <svg width="22" height="18" viewBox="0 0 22 18">
+                    <path d="M1 4H21 M1 13H21" stroke="currentColor" stroke-width="2" />
+                  </svg>
+                </button>
+              </>
+            </div>
+          </header>
+        </div>
+      </>
+    </>
+  )
+}

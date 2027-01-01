@@ -1,0 +1,50 @@
+{
+  "en": {
+    "light": [
+      "/screens/f190cdc49e51d299bbbc.png",
+      null,
+      null
+    ],
+    "dark": [
+      "/screens/dd144ff429e2c0403f9e.png",
+      null,
+      null
+    ]
+  },
+  "fr": {
+    "light": [
+      "/screens/1dd0c41b910f9788f3b0.png",
+      "/screens/1d3aea713362fe370ee4.png",
+      "/screens/892162288d6c915d6539.png"
+    ],
+    "dark": [
+      "/screens/5e91a2f730b38d4252f6.png",
+      "/screens/a2025a904f92ee21091a.png",
+      "/screens/433149541d37b87fb887.png"
+    ]
+  },
+  "es": {
+    "light": [
+      "/screens/bdba12ef43970838cc46.png",
+      "/screens/3a536b78d5af9c39bb15.png",
+      "/screens/99beaf6e46e8172dc032.png"
+    ],
+    "dark": [
+      "/screens/8606c6d5cce6603d05e3.png",
+      "/screens/3f86f6ead0a8cb07ee25.png",
+      "/screens/b7512323fb59887b8475.png"
+    ]
+  },
+  "hi": {
+    "light": [
+      "/screens/0291120f12d909f99594.png",
+      "/screens/82f42948ad92a9c40ff8.png",
+      "/screens/e6f63b6aafea7be3ced1.png"
+    ],
+    "dark": [
+      "/screens/2b447bdf7a1e489410d7.png",
+      "/screens/8145a22506831aac5a76.png",
+      "/screens/8b2e8716351d497e8437.png"
+    ]
+  }
+}

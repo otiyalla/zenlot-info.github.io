@@ -1,0 +1,192 @@
+---
+import Calculator from './Calculator.astro'
+import Verdict from './Verdict.astro'
+---
+
+<div class="trustBar">
+  <div class="bound">
+    <span>Free on iOS and Android</span><span>No broker password required</span><span
+      >MT4 import</span
+    ><span>Excel reports</span>
+  </div>
+</div><Verdict />
+<section class="routine bound">
+  <h2>Build a trading routine</h2>
+  <ol>
+    <li><b>Plan your trade</b><p>Set your risk and position size.</p></li>
+    <li><b>Record what happened</b><p>Log the trade and how you felt.</p></li>
+    <li><b>Review your decisions</b><p>Check your verdict for patterns.</p></li>
+  </ol>
+</section>
+<section class="bound risk" id="risk" data-id="risk">
+  <div class="flex title">
+    <h2>Zenlot risk calculator</h2><button class="load" data-load>Load sample</button>
+  </div>
+  <p>Choose an instrument for a live entry. Select a pip preset or edit either price.</p>
+  <Calculator /><a href="/risk-calculator/" data-page="risk-calculator" class="jump"
+    >Open full calculator</a
+  ><details>
+    <summary>How Zenlot calculates position size</summary><p>
+      Zenlot divides your account risk limit by the estimated loss per standard lot at the stop.
+      Zenlot uses 100,000 units per forex lot, 100 for gold and 5,000 for silver. The calculator
+      converts the quote currency into your account currency and rounds down to the nearest 0.01
+      lot. The target is optional and does not affect position size.
+    </p>
+    <p>
+      This standalone estimate excludes spread, fees, slippage and gaps. Actual losses can be
+      higher. Check your broker’s contract and lot rules. Only instrument and currency codes are
+      sent for quotes. Balances and trade levels stay in this browser. Conversion rates refresh
+      every minute while visible and expire after five minutes. Entry prices stay fixed until you
+      change them. Manual levels stay fixed when entry changes. Switching instrument or direction
+      restores the first presets. Clear take profit to calculate without a target. Changing currency
+      clears your balance. The calculator does not access your Zenlot account or place orders.
+    </p>
+  </details>
+</section>
+<div class="ink" id="features" data-id="features">
+  <div class="bound duo">
+    <div>
+      <div class="eyeline">Inside Zenlot</div><h2>What would you do differently next time?</h2>
+      <div class="options">
+        <button data-shot="0"
+          ><b>Write a reflection</b><p>
+            Save your first impression while the trade is fresh. Tag the emotion you felt and record
+            whether you stuck to your rules.
+          </p></button
+        >
+        <button data-shot="1"
+          ><b>Find a recurring habit</b><p>
+            After 10 evaluated trades, Behavioural Insights shows patterns in your decisions. Open
+            the trades behind each finding to see what happened.
+          </p></button
+        >
+        <button data-shot="2"
+          ><b>Review the week</b><p>
+            Compare gains and losses in pips. Go back to your notes to see which decisions you want
+            to repeat.
+          </p></button
+        >
+        <button data-shot="3"
+          ><b>Review an MT4 import</b><p>
+            Compare possible duplicates before you import. Link a match to keep your notes and use
+            the broker’s result.
+          </p></button
+        ><button data-shot="4"
+          ><b>Export reports to Excel</b><p>
+            Choose trade history, journal, calendar or analytics. Your account email receives a
+            24-hour link to one Excel workbook.
+          </p></button>
+      </div>
+    </div>
+    <figure>
+      <img
+        loading="lazy"
+        decoding="async"
+        class="appshot"
+        alt="Add a reflection in Zenlot"
+      /><figcaption>Zenlot for iOS · Example data</figcaption>
+    </figure>
+  </div>
+</div>
+<div class="bound duo import" id="import" data-id="import">
+  <div>
+    <div class="eyeline">MetaTrader 4</div><h2>Start with the trades you’ve already made.</h2><p>
+      Import closed trades directly from an MT4 desktop report. There’s no need to connect your
+      broker account or share a password.
+    </p><button class="action" data-to="download">Get Zenlot</button><a
+      href="/mt4-import/"
+      data-page="mt4-import"
+      class="jump">MT4 import guide</a>
+  </div>
+  <button class="revealSteps" aria-expanded="false" aria-controls="importSteps"
+    >Show import steps</button
+  ><ol id="importSteps">
+    <li>
+      <b>Export your history</b><p>
+        In MT4 on your desktop, open Account History, choose a date range and select Save as Report.
+        Keep the original HTM or HTML file.
+      </p>
+    </li>
+    <li>
+      <b>Open the report in Zenlot</b><p>
+        Open Profile → Import history or sign in to the web uploader with your Zenlot account.
+      </p>
+    </li>
+    <li>
+      <b>Review before you import</b><p>
+        Confirm the broker time and symbols, then check possible matches with trades you’ve entered
+        by hand. You can undo the import from its receipt.
+      </p>
+    </li>
+  </ol>
+</div>
+<section class="bound privacyBlock">
+  <h2>Your trading history belongs to you.</h2><div>
+    <p>
+      Zenlot records trades and never places orders. Import a report without sharing your broker
+      password, export your records to Excel or request account deletion.
+    </p><a href="https://privacy.zenlot.net/support/" target="_blank" rel="noopener">Support</a><a
+      href="https://privacy.zenlot.net/privacy-policy/"
+      target="_blank"
+      rel="noopener">Privacy</a
+    ><a href="https://privacy.zenlot.net/account-deletion/" target="_blank" rel="noopener"
+      >Account deletion</a>
+  </div>
+</section><section class="bound reading">
+  <a href="/resources/" data-page="resources" class="jump">Trading journal guides</a><div
+    class="guideList"
+  >
+    <a
+      href="/resources/first-journal-entry/"
+      data-page="resources/first-journal-entry"
+      class="readGuide"
+      ><span class="eyeline">Get started</span><h3>Write your first journal entry</h3><p>
+        Record the plan, the exit and one decision worth revisiting.
+      </p><span aria-hidden="true">↗</span></a
+    ><a
+      href="/resources/weekly-trade-review/"
+      data-page="resources/weekly-trade-review"
+      class="readGuide"
+      ><span class="eyeline">Weekly review</span><h3>Review a week of trades</h3><p>
+        Use a simple checklist to separate execution from profit and loss.
+      </p><span aria-hidden="true">↗</span></a
+    ><a href="/resources/excel-reports/" data-page="resources/excel-reports" class="readGuide"
+      ><span class="eyeline">Excel reports</span><h3>Export reports to Excel</h3><p>
+        Choose a date range and preview the sheets in a single workbook.
+      </p><span aria-hidden="true">↗</span></a>
+  </div>
+</section><div class="bound duo questions" id="faq" data-id="faq">
+  <h2>Questions about Zenlot</h2><div>
+    <details>
+      <summary>Is Zenlot free?</summary><p>Yes. Zenlot is currently free on iOS and Android.</p>
+    </details>
+    <details>
+      <summary>Does Zenlot place trades?</summary><p>
+        No. Zenlot is a journal. Orders stay with your broker.
+      </p>
+    </details>
+    <details>
+      <summary>Does MT4 import keep syncing?</summary><p>
+        No. Each import adds closed trades from one report. Export another report when you want to
+        update your history. Zenlot checks for duplicate tickets.
+      </p>
+    </details>
+    <details>
+      <summary>Will an import affect my live balance?</summary><p>
+        Imported history leaves your live balance, exposure and drawdown unchanged.
+      </p>
+    </details>
+    <details>
+      <summary>Can I export my journal to Excel?</summary><p>
+        In Profile, open Export reports. Select reports and dates, then tap Email my export. Zenlot
+        sends a download link to your verified account email. It expires after 24 hours.
+      </p><a href="/resources/excel-reports/" data-page="resources/excel-reports" class="jump"
+        >Try a sample workbook</a>
+    </details><details>
+      <summary>What does R mean in the sample week?</summary><p>
+        One R is the amount you planned to risk on a trade. A result of +1.2R means you gained 1.2
+        times that amount.
+      </p>
+    </details>
+  </div>
+</div>

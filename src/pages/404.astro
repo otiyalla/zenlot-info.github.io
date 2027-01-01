@@ -1,0 +1,125 @@
+---
+import { translate, languages } from '../site'
+const base = import.meta.env.BASE_URL
+const messages = languages.map((lang) =>
+  [
+    'Page not found',
+    'This link may be outdated. Try the homepage or open the risk calculator.',
+    'Back to home',
+    'Risk calculator',
+  ].map((k) => translate(k, lang)),
+)
+---
+
+<!doctype html>
+<html lang="en">
+  <head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><meta name="robots" content="noindex" /><link
+      rel="icon"
+      href={base + 'brand/favicon-32.png'}
+    /><title>Page not found · Zenlot</title>
+    <script is:inline>
+      try {
+        const mode = localStorage.getItem('zenlot:theme')
+        if (['light', 'dark'].includes(mode)) document.documentElement.dataset.mode = mode
+      } catch {}
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --ink: light-dark(#0c2743, #f1f7fc);
+        --accent: light-dark(#006d66, #62e0ce);
+        --paper: light-dark(#f2f8fa, #081d32);
+      }
+      [data-mode='light'] {
+        color-scheme: light;
+      }
+      [data-mode='dark'] {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        font: 17px/1.55 system-ui;
+        background: var(--paper);
+        color: var(--ink);
+      }
+      main {
+        width: min(88%, 680px);
+        margin: 10vh auto;
+      }
+      a {
+        color: var(--accent);
+        font-weight: 620;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+      .logo {
+        color: inherit;
+        gap: 10px;
+        font-size: 26px;
+        letter-spacing: -1px;
+        text-decoration: none;
+      }
+      b {
+        display: block;
+        margin-top: 12vh;
+        color: var(--accent);
+        letter-spacing: 0.12em;
+      }
+      h1 {
+        font-size: clamp(36px, 6vw, 64px);
+        letter-spacing: -0.035em;
+        line-height: 1.12;
+        margin: 14px 0;
+      }
+      p {
+        max-width: 48ch;
+      }
+      nav {
+        display: flex;
+        gap: 14px 26px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      nav a:first-child {
+        background: var(--accent);
+        color: var(--paper);
+        padding: 4px 20px;
+        border-radius: 9px;
+        text-decoration: none;
+      }
+      :focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 5px;
+      }
+    </style></head
+  ><body
+    ><main>
+      <a class="logo" href={base}
+        ><img alt="" width="38" height="38" src={base + 'brand/apple-touch-icon.png'} />Zenlot</a
+      ><b>404</b><h1>Page not found</h1><p>
+        This link may be outdated. Try the homepage or open the risk calculator.
+      </p><nav>
+        <a href={base}>Back to home</a><a href={base + 'risk-calculator/'}>Risk calculator ↗</a>
+      </nav>
+    </main><script define:vars={{ messages, languages, base }}>
+      const lang = location.pathname.slice(base.length).split('/')[0]
+      if (languages.includes(lang) && lang !== 'en') {
+        document.documentElement.lang = lang
+        const [title, text, back, calc] = messages[languages.indexOf(lang)]
+        document.title = title + ' · Zenlot'
+        document.querySelector('h1').textContent = title
+        document.querySelector('p').textContent = text
+        const [logo, home, risk] = document.links
+        logo.href = home.href = base + lang + '/'
+        home.textContent = back
+        risk.href = home.href + 'risk-calculator/'
+        risk.textContent = calc + ' ↗'
+      }
+    </script></body
+  >
+</html>

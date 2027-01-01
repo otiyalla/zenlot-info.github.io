@@ -1,0 +1,34 @@
+---
+import StoreLinks from './StoreLinks.astro'
+---
+
+<div class="mast">
+  <div class="bound hero" id="intro" tabindex="-1">
+    <div class="intro">
+      <div class="eyeline">Forex trading journal</div>
+      <h1>Know your risk.<br /><em>Improve your trading decisions.</em></h1>
+      <p>
+        Calculate your position size, import your MT4 history and discover which trading habits are
+        helping or hurting your performance.
+      </p>
+      <StoreLinks />
+      <button class="under" data-to="risk">Try the risk calculator <span>↓</span></button>
+    </div>
+    <div class="week" id="sample" data-id="sample">
+      <div class="flex">
+        <strong>Trading journal</strong><small>Sample week &nbsp; / &nbsp; 6–10 Jul</small>
+      </div>
+      <div class="days" aria-label="Choose a trading day"></div>
+      <div aria-live="polite" class="readout"></div>
+      <div class="flex browse">
+        <button class="prev" aria-label="Previous day">←</button><button
+          class="use"
+          data-to="verdict"
+          style="width:auto">Review this trade <span aria-hidden="true">↓</span></button
+        ><button class="next" aria-label="Next day">→</button>
+      </div><button class="earlyPreview" aria-haspopup="dialog"
+        >See the Zenlot app <span aria-hidden="true">↗</span></button
+      >
+    </div>
+  </div>
+</div>

@@ -1,0 +1,74 @@
+{
+  "entry": {
+    "en": {
+      "light": "/screens/f190cdc49e51d299bbbc.png",
+      "dark": "/screens/dd144ff429e2c0403f9e.png"
+    },
+    "fr": {
+      "light": "/screens/1dd0c41b910f9788f3b0.png",
+      "dark": "/screens/5e91a2f730b38d4252f6.png"
+    },
+    "es": {
+      "light": "/screens/bdba12ef43970838cc46.png",
+      "dark": "/screens/8606c6d5cce6603d05e3.png"
+    },
+    "hi": {
+      "light": "/screens/0291120f12d909f99594.png",
+      "dark": "/screens/2b447bdf7a1e489410d7.png"
+    }
+  },
+  "week": {
+    "en": {
+      "light": "/screens/d4ebe096af8843fc38ac.jpeg",
+      "dark": "/screens/411ccb2a7ee6b8e4385e.jpeg"
+    },
+    "fr": {
+      "light": "/screens/1d3aea713362fe370ee4.png",
+      "dark": "/screens/a2025a904f92ee21091a.png"
+    },
+    "es": {
+      "light": "/screens/3a536b78d5af9c39bb15.png",
+      "dark": "/screens/3f86f6ead0a8cb07ee25.png"
+    },
+    "hi": {
+      "light": "/screens/82f42948ad92a9c40ff8.png",
+      "dark": "/screens/8145a22506831aac5a76.png"
+    }
+  },
+  "match": {
+    "en": {
+      "dark": "/screens/a457bcc4478c81eebdb3.png",
+      "light": "/screens/bf79e83988da26c645fa.png"
+    },
+    "fr": {
+      "dark": "/screens/6cd29f338dfa198df9de.png",
+      "light": "/screens/8bf4e9b01af2689a7048.png"
+    },
+    "es": {
+      "dark": "/screens/41af2203e373d177f38a.png",
+      "light": "/screens/f375b067a6792c41774e.png"
+    },
+    "hi": {
+      "dark": "/screens/3530327f83546bc6f0ea.png",
+      "light": "/screens/8bba2dff32d85987bff7.png"
+    }
+  },
+  "excel": {
+    "en": {
+      "dark": "/screens/4b94fc65c91d549f7f05.png",
+      "light": "/screens/dd08f3227a572083c2b8.png"
+    },
+    "fr": {
+      "dark": "/screens/8eca16c5a79dc6ce7223.png",
+      "light": "/screens/fd2165f50c3f461199ae.png"
+    },
+    "es": {
+      "dark": "/screens/b4b6c2eb1d703b8642ca.png",
+      "light": "/screens/6b3403fcd7b0f40e6650.png"
+    },
+    "hi": {
+      "dark": "/screens/65b1b5279dfe2c95ed94.png",
+      "light": "/screens/ab741b32c067c66d1818.png"
+    }
+  }
+}
